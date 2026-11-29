@@ -204,7 +204,7 @@
     "repo": "xgboost",
     "number": 5670,
     "category": "bug",
-    "has_pr": false,
+    "has_pr": true,
     "language": "C++"
   },
   {
@@ -260,7 +260,7 @@
     "repo": "openui",
     "number": 1693,
     "category": "bug",
-    "has_pr": false,
+    "has_pr": true,
     "language": "TypeScript"
   },
   {

@@ -98,14 +98,14 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 3 | [Service worker leaves `/public/` requests pending after a...](https://github.com/marimo-team/marimo/issues/12142) | [marimo-team/marimo](https://github.com/marimo-team/marimo) | 🟢 Open |
 | 4 | [BUG: Exception on .buffer on empty dataframe with empty d...](https://github.com/geopandas/geopandas/issues/3895) | [geopandas/geopandas](https://github.com/geopandas/geopandas) | 🟢 Open |
 | 5 | [BUG: Different initialization methods lead to different d...](https://github.com/pandas-dev/pandas/issues/42971) | [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 🟢 Open |
-| 6 | [[R] bug in creation of stratified folds](https://github.com/dmlc/xgboost/issues/5670) | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 🟢 Open |
+| 6 | [[R] bug in creation of stratified folds](https://github.com/dmlc/xgboost/issues/5670) | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 🟡 PR Proposed |
 | 7 | [`fixDependencies` adds dependencies from version catalogu...](https://github.com/autonomousapps/dependency-analysis-gradle-plugin/issues/1990) | [autonomousapps/dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) | 🟢 Open |
 | 8 | [react-components: chart axis labels repeat for small deci...](https://github.com/thesysdev/openui/issues/1687) | [thesysdev/openui](https://github.com/thesysdev/openui) | 🟢 Open |
 | 9 | [fltmc instances problem](https://github.com/dokan-dev/dokany/issues/1305) | [dokan-dev/dokany](https://github.com/dokan-dev/dokany) | 🟢 Open |
 | 10 | [Prebuilt GHCR image is not anonymously pullable: is the p...](https://github.com/BaaRai/ARTEX/issues/485) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 🟢 Open |
 | 11 | [cpu: x64: f16 depthwise 1xK convolution hangs creating br...](https://github.com/uxlfoundation/oneDNN/issues/6185) | [uxlfoundation/oneDNN](https://github.com/uxlfoundation/oneDNN) | 🟢 Open |
 | 12 | [[Bug]: Input光标问题](https://github.com/NervJS/taro/issues/17893) | [NervJS/taro](https://github.com/NervJS/taro) | 🟢 Open |
-| 13 | [lang-core: member access on a component instance reads it...](https://github.com/thesysdev/openui/issues/1693) | [thesysdev/openui](https://github.com/thesysdev/openui) | 🟢 Open |
+| 13 | [lang-core: member access on a component instance reads it...](https://github.com/thesysdev/openui/issues/1693) | [thesysdev/openui](https://github.com/thesysdev/openui) | 🟡 PR Proposed |
 | 14 | [Unable to create a dataset from a parquet file in S3](https://github.com/huggingface/datasets/issues/3581) | [huggingface/datasets](https://github.com/huggingface/datasets) | 🟢 Open |
 <!-- ISSUES:BUGS:END -->
 

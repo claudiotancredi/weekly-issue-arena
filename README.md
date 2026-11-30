@@ -119,7 +119,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 |---|-------|------------|--------|
 | 1 | [Improve tests by using global_random_seed fixture to make...](https://github.com/scikit-learn/scikit-learn/issues/22827) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
 | 2 | [[MNT]: Data size consistency checks in _CollectionsWithSizes](https://github.com/matplotlib/matplotlib/issues/28833) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
-| 3 | [Improve tests to make them run on variously typed data us...](https://github.com/scikit-learn/scikit-learn/issues/22881) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
+| 3 | [Improve tests to make them run on variously typed data us...](https://github.com/scikit-learn/scikit-learn/issues/22881) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🔴 Closed |
 | 4 | [AnimateDiff SparseCtrl RGB does not work as expected](https://github.com/huggingface/diffusers/issues/9508) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
 | 5 | [Proposal: Add `cisd` function for argument in degrees](https://github.com/JuliaLang/julia/issues/60445) | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 🟢 Open |
 | 6 | [Add KV Cache for Autoregressive Inference](https://github.com/huggingface/diffusers/issues/12600) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |

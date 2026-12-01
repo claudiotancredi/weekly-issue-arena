@@ -73,7 +73,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 8 | [[Bug]: Loyalty gift card creation rejects decimal-comma a...](https://github.com/medusajs/medusa/issues/17375) | [medusajs/medusa](https://github.com/medusajs/medusa) | 🟢 Open |
 | 9 | [[Feature] To add Karpenter Do Not Disrupt policy for Karp...](https://github.com/kyverno/policies/issues/1191) | [kyverno/policies](https://github.com/kyverno/policies) | 🟢 Open |
 | 10 | [Windows & WSL: performance audit and improvement pass](https://github.com/stablyai/orca/issues/9300) | [stablyai/orca](https://github.com/stablyai/orca) | 🟢 Open |
-| 11 | [@medusajs/ui: DataTable filter popover loops ("Maximum up...](https://github.com/medusajs/medusa/issues/17346) | [medusajs/medusa](https://github.com/medusajs/medusa) | 🟢 Open |
+| 11 | [@medusajs/ui: DataTable filter popover loops ("Maximum up...](https://github.com/medusajs/medusa/issues/17346) | [medusajs/medusa](https://github.com/medusajs/medusa) | 🔴 Closed |
 | 12 | [Dialect class defaults are not documented.](https://github.com/python/cpython/issues/68335) | [python/cpython](https://github.com/python/cpython) | 🟢 Open |
 | 13 | [Clean up warnings in doc build](https://github.com/dask/dask/issues/5610) | [dask/dask](https://github.com/dask/dask) | 🟢 Open |
 | 14 | [Remove line numbers from !eval command output.](https://github.com/python-discord/bot/issues/1697) | [python-discord/bot](https://github.com/python-discord/bot) | 🟢 Open |
@@ -94,11 +94,11 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
 | 1 | [Uninstall doesn't uninstall cleanly](https://github.com/openinterpreter/openinterpreter/issues/1955) | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 🟢 Open |
-| 2 | [[Bug]: [Windows][v1.4.280] Repeated native crashes - Acce...](https://github.com/stablyai/orca/issues/51113) | [stablyai/orca](https://github.com/stablyai/orca) | 🟢 Open |
-| 3 | [Service worker leaves `/public/` requests pending after a...](https://github.com/marimo-team/marimo/issues/12142) | [marimo-team/marimo](https://github.com/marimo-team/marimo) | 🟢 Open |
+| 2 | [[Bug]: [Windows][v1.4.280] Repeated native crashes - Acce...](https://github.com/stablyai/orca/issues/51113) | [stablyai/orca](https://github.com/stablyai/orca) | 🔴 Closed |
+| 3 | [Service worker leaves `/public/` requests pending after a...](https://github.com/marimo-team/marimo/issues/12142) | [marimo-team/marimo](https://github.com/marimo-team/marimo) | 🟡 PR Proposed |
 | 4 | [BUG: Exception on .buffer on empty dataframe with empty d...](https://github.com/geopandas/geopandas/issues/3895) | [geopandas/geopandas](https://github.com/geopandas/geopandas) | 🟢 Open |
 | 5 | [BUG: Different initialization methods lead to different d...](https://github.com/pandas-dev/pandas/issues/42971) | [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 🟢 Open |
-| 6 | [[R] bug in creation of stratified folds](https://github.com/dmlc/xgboost/issues/5670) | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 🟡 PR Proposed |
+| 6 | [[R] bug in creation of stratified folds](https://github.com/dmlc/xgboost/issues/5670) | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 🔴 Closed |
 | 7 | [`fixDependencies` adds dependencies from version catalogu...](https://github.com/autonomousapps/dependency-analysis-gradle-plugin/issues/1990) | [autonomousapps/dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) | 🟢 Open |
 | 8 | [react-components: chart axis labels repeat for small deci...](https://github.com/thesysdev/openui/issues/1687) | [thesysdev/openui](https://github.com/thesysdev/openui) | 🟢 Open |
 | 9 | [fltmc instances problem](https://github.com/dokan-dev/dokany/issues/1305) | [dokan-dev/dokany](https://github.com/dokan-dev/dokany) | 🟢 Open |

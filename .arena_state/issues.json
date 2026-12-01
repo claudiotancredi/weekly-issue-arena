@@ -178,7 +178,8 @@
           "author": "pnodet",
           "listed_at": "2026-11-27T17:00:00+00:00",
           "language": "TypeScript",
-          "has_pr": false
+          "has_pr": false,
+          "closed": true
         },
         {
           "number": 68335,
@@ -334,7 +335,8 @@
           "author": "Aris0211",
           "listed_at": "2026-11-27T17:00:00+00:00",
           "language": "TypeScript",
-          "has_pr": false
+          "has_pr": false,
+          "closed": true
         },
         {
           "number": 12142,
@@ -348,7 +350,7 @@
           "author": "olibridge01",
           "listed_at": "2026-11-27T17:00:00+00:00",
           "language": "Python",
-          "has_pr": false
+          "has_pr": true
         },
         {
           "number": 3895,
@@ -390,7 +392,8 @@
           "author": "JaakobKind",
           "listed_at": "2026-11-27T17:00:00+00:00",
           "language": "C++",
-          "has_pr": true
+          "has_pr": true,
+          "closed": true
         },
         {
           "number": 1990,

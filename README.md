@@ -78,7 +78,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 13 | [Clean up warnings in doc build](https://github.com/dask/dask/issues/5610) | [dask/dask](https://github.com/dask/dask) | 🟢 Open |
 | 14 | [Remove line numbers from !eval command output.](https://github.com/python-discord/bot/issues/1697) | [python-discord/bot](https://github.com/python-discord/bot) | 🟢 Open |
 | 15 | [Add Prompt Retrieval](https://github.com/embeddings-benchmark/mteb/issues/95) | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | 🟢 Open |
-| 16 | [Locked folder asset deletion inconsistent between App and...](https://github.com/immich-app/immich/issues/33576) | [immich-app/immich](https://github.com/immich-app/immich) | 🟢 Open |
+| 16 | [Locked folder asset deletion inconsistent between App and...](https://github.com/immich-app/immich/issues/33576) | [immich-app/immich](https://github.com/immich-app/immich) | 🟡 PR Proposed |
 | 17 | [RTD flyout view page source link is broken for API docs](https://github.com/bytewax/bytewax/issues/409) | [bytewax/bytewax](https://github.com/bytewax/bytewax) | 🟢 Open |
 | 18 | [Allow silencing of threads](https://github.com/python-discord/bot/issues/2451) | [python-discord/bot](https://github.com/python-discord/bot) | 🟢 Open |
 | 19 | [Unit test stub autogenerator](https://github.com/apache/hamilton/issues/74) | [apache/hamilton](https://github.com/apache/hamilton) | 🟢 Open |

@@ -124,7 +124,7 @@
     "repo": "immich",
     "number": 33576,
     "category": "gfi",
-    "has_pr": false,
+    "has_pr": true,
     "language": "TypeScript"
   },
   {

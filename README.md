@@ -63,26 +63,26 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 <!-- ISSUES:GFI:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [Add datatype related functions known from other libraries](https://github.com/helmholtz-analytics/heat/issues/2095) | [helmholtz-analytics/heat](https://github.com/helmholtz-analytics/heat) | 🟢 Open |
-| 2 | [[Umbrella][Feature][Connector] Support New Connectors — C...](https://github.com/apache/seatunnel/issues/10753) | [apache/seatunnel](https://github.com/apache/seatunnel) | 🟢 Open |
-| 3 | [Can not reproduce Qwen3-Embedding results](https://github.com/embeddings-benchmark/mteb/issues/2907) | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | 🟢 Open |
-| 4 | [Add Saliency Cards to documentation](https://github.com/inseq-team/inseq/issues/203) | [inseq-team/inseq](https://github.com/inseq-team/inseq) | 🟢 Open |
-| 5 | [Incremental SVD directly from zarr file](https://github.com/helmholtz-analytics/heat/issues/2003) | [helmholtz-analytics/heat](https://github.com/helmholtz-analytics/heat) | 🟢 Open |
-| 6 | [Separate nightly CI from posted CI badge](https://github.com/FluxML/Flux.jl/issues/2237) | [FluxML/Flux.jl](https://github.com/FluxML/Flux.jl) | 🟢 Open |
-| 7 | [PWA: Project added in expense claim form in PWA not saved...](https://github.com/frappe/hrms/issues/2003) | [frappe/hrms](https://github.com/frappe/hrms) | 🟢 Open |
-| 8 | [[Bug]: Loyalty gift card creation rejects decimal-comma a...](https://github.com/medusajs/medusa/issues/17375) | [medusajs/medusa](https://github.com/medusajs/medusa) | 🟢 Open |
-| 9 | [[Feature] To add Karpenter Do Not Disrupt policy for Karp...](https://github.com/kyverno/policies/issues/1191) | [kyverno/policies](https://github.com/kyverno/policies) | 🟢 Open |
-| 10 | [Windows & WSL: performance audit and improvement pass](https://github.com/stablyai/orca/issues/9300) | [stablyai/orca](https://github.com/stablyai/orca) | 🟢 Open |
-| 11 | [@medusajs/ui: DataTable filter popover loops ("Maximum up...](https://github.com/medusajs/medusa/issues/17346) | [medusajs/medusa](https://github.com/medusajs/medusa) | 🔴 Closed |
-| 12 | [Dialect class defaults are not documented.](https://github.com/python/cpython/issues/68335) | [python/cpython](https://github.com/python/cpython) | 🟢 Open |
-| 13 | [Clean up warnings in doc build](https://github.com/dask/dask/issues/5610) | [dask/dask](https://github.com/dask/dask) | 🟢 Open |
-| 14 | [Remove line numbers from !eval command output.](https://github.com/python-discord/bot/issues/1697) | [python-discord/bot](https://github.com/python-discord/bot) | 🟢 Open |
-| 15 | [Add Prompt Retrieval](https://github.com/embeddings-benchmark/mteb/issues/95) | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | 🟢 Open |
-| 16 | [Locked folder asset deletion inconsistent between App and...](https://github.com/immich-app/immich/issues/33576) | [immich-app/immich](https://github.com/immich-app/immich) | 🟡 PR Proposed |
-| 17 | [RTD flyout view page source link is broken for API docs](https://github.com/bytewax/bytewax/issues/409) | [bytewax/bytewax](https://github.com/bytewax/bytewax) | 🟢 Open |
-| 18 | [Allow silencing of threads](https://github.com/python-discord/bot/issues/2451) | [python-discord/bot](https://github.com/python-discord/bot) | 🟢 Open |
-| 19 | [Unit test stub autogenerator](https://github.com/apache/hamilton/issues/74) | [apache/hamilton](https://github.com/apache/hamilton) | 🟢 Open |
-| 20 | [User-exposed optimiser skipping](https://github.com/fastmachinelearning/hls4ml/issues/1128) | [fastmachinelearning/hls4ml](https://github.com/fastmachinelearning/hls4ml) | 🟢 Open |
+| 1 | [Can not swipe between workspaces in bottom padding-block ...](https://github.com/zen-browser/desktop/issues/15557) | [zen-browser/desktop](https://github.com/zen-browser/desktop) | 🟢 Open |
+| 2 | [[discussion] Analyzing a list of tensors stored as interm...](https://github.com/pytorch/pytorch/issues/91692) | [pytorch/pytorch](https://github.com/pytorch/pytorch) | 🟢 Open |
+| 3 | [docs: translate concept pages to Japanese (.ja.mdx)](https://github.com/xybrid-ai/xybrid/issues/154) | [xybrid-ai/xybrid](https://github.com/xybrid-ai/xybrid) | 🟢 Open |
+| 4 | [[feature] Removal of KFP dependency in the Executor](https://github.com/kubeflow/pipelines/issues/12090) | [kubeflow/pipelines](https://github.com/kubeflow/pipelines) | 🟢 Open |
+| 5 | [docs: verify every live document against the code, one su...](https://github.com/apache/maka/issues/3522) | [apache/maka](https://github.com/apache/maka) | 🟢 Open |
+| 6 | [【推荐内容】合集](https://github.com/jingyaogong/minimind/issues/504) | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🟢 Open |
+| 7 | [Prometheus: PromLink component tests are flaky](https://github.com/grafana/grafana/issues/74382) | [grafana/grafana](https://github.com/grafana/grafana) | 🟢 Open |
+| 8 | [[Doc] Update list of winning solutions in data science co...](https://github.com/dmlc/xgboost/issues/6173) | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 🟢 Open |
+| 9 | [Add valgrind stateless test for check memory leak](https://github.com/databendlabs/databend/issues/5039) | [databendlabs/databend](https://github.com/databendlabs/databend) | 🟢 Open |
+| 10 | [Expose non-speech-token suppression as an ASR option](https://github.com/xybrid-ai/xybrid/issues/483) | [xybrid-ai/xybrid](https://github.com/xybrid-ai/xybrid) | 🟢 Open |
+| 11 | [[RFC]: Limit the use of envvars in vLLM](https://github.com/vllm-project/vllm/issues/25700) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 🟢 Open |
+| 12 | [Enable ruff rule PLW1510 codebase wide](https://github.com/pytorch/pytorch/issues/115016) | [pytorch/pytorch](https://github.com/pytorch/pytorch) | 🟢 Open |
+| 13 | [[Betatesting] Power tower inspection exercise](https://github.com/JdeRobot/RoboticsAcademy/issues/3463) | [JdeRobot/RoboticsAcademy](https://github.com/JdeRobot/RoboticsAcademy) | 🟢 Open |
+| 14 | [[feature]: fail lint if keploy/integrations is present in...](https://github.com/keploy/keploy/issues/3035) | [keploy/keploy](https://github.com/keploy/keploy) | 🟢 Open |
+| 15 | [change the localizer condition identifiers](https://github.com/nilearn/nilearn/issues/2386) | [nilearn/nilearn](https://github.com/nilearn/nilearn) | 🟢 Open |
+| 16 | [Hot deployment stream-rocketmq MQClientException: The pro...](https://github.com/alibaba/spring-cloud-alibaba/issues/2390) | [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 🟢 Open |
+| 17 | [Anatomical / Bowsher Prior for emission tomography](https://github.com/deepinv/deepinv/issues/1510) | [deepinv/deepinv](https://github.com/deepinv/deepinv) | 🟢 Open |
+| 18 | [activeDeadlineSeconds like capability in a job](https://github.com/volcano-sh/volcano/issues/2761) | [volcano-sh/volcano](https://github.com/volcano-sh/volcano) | 🟢 Open |
+| 19 | [[meta] Add new `HttpSpec` checks](https://github.com/wemake-services/django-modern-rest/issues/1341) | [wemake-services/django-modern-rest](https://github.com/wemake-services/django-modern-rest) | 🟢 Open |
+| 20 | [DOC: signal: add FIR filter examples](https://github.com/scipy/scipy/issues/4368) | [scipy/scipy](https://github.com/scipy/scipy) | 🟢 Open |
 <!-- ISSUES:GFI:END -->
 
 </details>
@@ -93,39 +93,38 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 <!-- ISSUES:BUGS:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [Uninstall doesn't uninstall cleanly](https://github.com/openinterpreter/openinterpreter/issues/1955) | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 🟢 Open |
-| 2 | [[Bug]: [Windows][v1.4.280] Repeated native crashes - Acce...](https://github.com/stablyai/orca/issues/51113) | [stablyai/orca](https://github.com/stablyai/orca) | 🔴 Closed |
-| 3 | [Service worker leaves `/public/` requests pending after a...](https://github.com/marimo-team/marimo/issues/12142) | [marimo-team/marimo](https://github.com/marimo-team/marimo) | 🔴 Closed |
-| 4 | [BUG: Exception on .buffer on empty dataframe with empty d...](https://github.com/geopandas/geopandas/issues/3895) | [geopandas/geopandas](https://github.com/geopandas/geopandas) | 🟢 Open |
-| 5 | [BUG: Different initialization methods lead to different d...](https://github.com/pandas-dev/pandas/issues/42971) | [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | 🟢 Open |
-| 6 | [[R] bug in creation of stratified folds](https://github.com/dmlc/xgboost/issues/5670) | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 🔴 Closed |
-| 7 | [`fixDependencies` adds dependencies from version catalogu...](https://github.com/autonomousapps/dependency-analysis-gradle-plugin/issues/1990) | [autonomousapps/dependency-analysis-gradle-plugin](https://github.com/autonomousapps/dependency-analysis-gradle-plugin) | 🟢 Open |
-| 8 | [react-components: chart axis labels repeat for small deci...](https://github.com/thesysdev/openui/issues/1687) | [thesysdev/openui](https://github.com/thesysdev/openui) | 🟢 Open |
-| 9 | [fltmc instances problem](https://github.com/dokan-dev/dokany/issues/1305) | [dokan-dev/dokany](https://github.com/dokan-dev/dokany) | 🟢 Open |
-| 10 | [Prebuilt GHCR image is not anonymously pullable: is the p...](https://github.com/BaaRai/ARTEX/issues/485) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 🔴 Closed |
-| 11 | [cpu: x64: f16 depthwise 1xK convolution hangs creating br...](https://github.com/uxlfoundation/oneDNN/issues/6185) | [uxlfoundation/oneDNN](https://github.com/uxlfoundation/oneDNN) | 🟢 Open |
-| 12 | [[Bug]: Input光标问题](https://github.com/NervJS/taro/issues/17893) | [NervJS/taro](https://github.com/NervJS/taro) | 🟢 Open |
-| 13 | [lang-core: member access on a component instance reads it...](https://github.com/thesysdev/openui/issues/1693) | [thesysdev/openui](https://github.com/thesysdev/openui) | 🟡 PR Proposed |
-| 14 | [Unable to create a dataset from a parquet file in S3](https://github.com/huggingface/datasets/issues/3581) | [huggingface/datasets](https://github.com/huggingface/datasets) | 🟢 Open |
+| 1 | [[bug] InputText（minitouch、maatouch、adbinput） 在雷电模拟器使用无效，I...](https://github.com/MaaXYZ/MaaFramework/issues/1495) | [MaaXYZ/MaaFramework](https://github.com/MaaXYZ/MaaFramework) | 🟢 Open |
+| 2 | [Make AI settings more discoverable](https://github.com/jupyterlab/jupyter-ai/issues/1366) | [jupyterlab/jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | 🟢 Open |
+| 3 | [MacBook导出视频的时候报错，无法正常导出视频。](https://github.com/openfilm/openfilm/issues/478) | [openfilm/openfilm](https://github.com/openfilm/openfilm) | 🟢 Open |
+| 4 | [[bug] Neon integration](https://github.com/dyad-sh/dyad/issues/5120) | [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 🟢 Open |
+| 5 | [KNNImputer returns incorrect feature names with keep_empt...](https://github.com/scikit-learn/scikit-learn/issues/35610) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
+| 6 | [Engine-only pause makes Resume return 409 "only a paused ...](https://github.com/BaaRai/ARTEX/issues/981) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 🟢 Open |
+| 7 | [[Bug 🐛]: sync-release-matrix.py --fix fails: release/READ...](https://github.com/llm-d/llm-d/issues/3154) | [llm-d/llm-d](https://github.com/llm-d/llm-d) | 🟢 Open |
+| 8 | [CVAT cloud storage ingestion fails on JPEGs with large RE...](https://github.com/cvat-ai/cvat/issues/10570) | [cvat-ai/cvat](https://github.com/cvat-ai/cvat) | 🟢 Open |
+| 9 | [Telescope does not show buffers, sometimes](https://github.com/nvim-telescope/telescope.nvim/issues/3698) | [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | 🟢 Open |
+| 10 | [Make stop and upgrades authoritative before AOS 2026.9.0](https://github.com/unicity-aos/aos-ce/issues/109) | [unicity-aos/aos-ce](https://github.com/unicity-aos/aos-ce) | 🟢 Open |
+| 11 | [Temperature settngs in Celsius when HA is set to fahrenheit](https://github.com/existence-master/Sentient/issues/570) | [existence-master/Sentient](https://github.com/existence-master/Sentient) | 🟢 Open |
+| 12 | [ONNXRuntime won't build](https://github.com/triton-inference-server/server/issues/8906) | [triton-inference-server/server](https://github.com/triton-inference-server/server) | 🟢 Open |
+| 13 | [[Bug]](https://github.com/matomo-org/matomo/issues/25876) | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 🟢 Open |
+| 14 | [With dataloader RSS memory consumed by HF datasets monoto...](https://github.com/huggingface/datasets/issues/4883) | [huggingface/datasets](https://github.com/huggingface/datasets) | 🟢 Open |
 <!-- ISSUES:BUGS:END -->
 
 </details>
 
 <details>
-<summary> 😓 Hard Issues (9)</summary>
+<summary> 😓 Hard Issues (8)</summary>
 
 <!-- ISSUES:HARD:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [Improve tests by using global_random_seed fixture to make...](https://github.com/scikit-learn/scikit-learn/issues/22827) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
-| 2 | [[MNT]: Data size consistency checks in _CollectionsWithSizes](https://github.com/matplotlib/matplotlib/issues/28833) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
-| 3 | [Improve tests to make them run on variously typed data us...](https://github.com/scikit-learn/scikit-learn/issues/22881) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🔴 Closed |
-| 4 | [AnimateDiff SparseCtrl RGB does not work as expected](https://github.com/huggingface/diffusers/issues/9508) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
-| 5 | [Proposal: Add `cisd` function for argument in degrees](https://github.com/JuliaLang/julia/issues/60445) | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 🟢 Open |
-| 6 | [Add KV Cache for Autoregressive Inference](https://github.com/huggingface/diffusers/issues/12600) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
-| 7 | [matplotlib eventplot not shows all the binary data for bi...](https://github.com/matplotlib/matplotlib/issues/20243) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
-| 8 | [`complex` errors on nested arrays](https://github.com/JuliaLang/julia/issues/59462) | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 🟢 Open |
-| 9 | [Document potential traps around Rasterio's multiple envir...](https://github.com/rasterio/rasterio/issues/1270) | [rasterio/rasterio](https://github.com/rasterio/rasterio) | 🟢 Open |
+| 1 | [Add KV Cache for Autoregressive Inference](https://github.com/huggingface/diffusers/issues/12600) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
+| 2 | [Add friedman's H statistic](https://github.com/scikit-learn/scikit-learn/issues/22383) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
+| 3 | [Native categorical splitting enhancements in DecisionTree...](https://github.com/scikit-learn/scikit-learn/issues/33965) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
+| 4 | [[Tracker] use micro-conditioning for the SDXL trainers](https://github.com/huggingface/diffusers/issues/6586) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
+| 5 | [matplotlib eventplot not shows all the binary data for bi...](https://github.com/matplotlib/matplotlib/issues/20243) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
+| 6 | [Document potential traps around Rasterio's multiple envir...](https://github.com/rasterio/rasterio/issues/1270) | [rasterio/rasterio](https://github.com/rasterio/rasterio) | 🟢 Open |
+| 7 | [[Doc]: incorporate artist architecture content from matpl...](https://github.com/matplotlib/matplotlib/issues/31597) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
+| 8 | [Update demo video on adding packages for Using ExecuTorch...](https://github.com/pytorch/executorch/issues/17425) | [pytorch/executorch](https://github.com/pytorch/executorch) | 🟢 Open |
 <!-- ISSUES:HARD:END -->
 
 </details>

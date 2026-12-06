@@ -95,7 +95,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 |---|-------|------------|--------|
 | 1 | [[bug] InputText（minitouch、maatouch、adbinput） 在雷电模拟器使用无效，I...](https://github.com/MaaXYZ/MaaFramework/issues/1495) | [MaaXYZ/MaaFramework](https://github.com/MaaXYZ/MaaFramework) | 🟢 Open |
 | 2 | [Make AI settings more discoverable](https://github.com/jupyterlab/jupyter-ai/issues/1366) | [jupyterlab/jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | 🟢 Open |
-| 3 | [MacBook导出视频的时候报错，无法正常导出视频。](https://github.com/openfilm/openfilm/issues/478) | [openfilm/openfilm](https://github.com/openfilm/openfilm) | 🟢 Open |
+| 3 | [MacBook导出视频的时候报错，无法正常导出视频。](https://github.com/openfilm/openfilm/issues/478) | [openfilm/openfilm](https://github.com/openfilm/openfilm) | 🔴 Closed |
 | 4 | [[bug] Neon integration](https://github.com/dyad-sh/dyad/issues/5120) | [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 🟢 Open |
 | 5 | [KNNImputer returns incorrect feature names with keep_empt...](https://github.com/scikit-learn/scikit-learn/issues/35610) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
 | 6 | [Engine-only pause makes Resume return 409 "only a paused ...](https://github.com/BaaRai/ARTEX/issues/981) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 🔴 Closed |

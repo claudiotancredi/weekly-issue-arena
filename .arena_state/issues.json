@@ -390,7 +390,8 @@
           "author": "marcelooprimo",
           "listed_at": "2026-12-04T17:00:00+00:00",
           "language": "Go",
-          "has_pr": false
+          "has_pr": false,
+          "closed": true
         },
         {
           "number": 3154,

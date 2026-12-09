@@ -99,7 +99,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 4 | [[bug] Neon integration](https://github.com/dyad-sh/dyad/issues/5120) | [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 🟢 Open |
 | 5 | [KNNImputer returns incorrect feature names with keep_empt...](https://github.com/scikit-learn/scikit-learn/issues/35610) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
 | 6 | [Engine-only pause makes Resume return 409 "only a paused ...](https://github.com/BaaRai/ARTEX/issues/981) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 🔴 Closed |
-| 7 | [[Bug 🐛]: sync-release-matrix.py --fix fails: release/READ...](https://github.com/llm-d/llm-d/issues/3154) | [llm-d/llm-d](https://github.com/llm-d/llm-d) | 🟢 Open |
+| 7 | [[Bug 🐛]: sync-release-matrix.py --fix fails: release/READ...](https://github.com/llm-d/llm-d/issues/3154) | [llm-d/llm-d](https://github.com/llm-d/llm-d) | 🔴 Closed |
 | 8 | [CVAT cloud storage ingestion fails on JPEGs with large RE...](https://github.com/cvat-ai/cvat/issues/10570) | [cvat-ai/cvat](https://github.com/cvat-ai/cvat) | 🟢 Open |
 | 9 | [Telescope does not show buffers, sometimes](https://github.com/nvim-telescope/telescope.nvim/issues/3698) | [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | 🟢 Open |
 | 10 | [Make stop and upgrades authoritative before AOS 2026.9.0](https://github.com/unicity-aos/aos-ce/issues/109) | [unicity-aos/aos-ce](https://github.com/unicity-aos/aos-ce) | 🟢 Open |

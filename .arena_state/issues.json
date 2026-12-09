@@ -406,7 +406,8 @@
           "author": "RoeeSivan",
           "listed_at": "2026-12-04T17:00:00+00:00",
           "language": "Python",
-          "has_pr": false
+          "has_pr": false,
+          "closed": true
         },
         {
           "number": 10570,

@@ -105,7 +105,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 10 | [Make stop and upgrades authoritative before AOS 2026.9.0](https://github.com/unicity-aos/aos-ce/issues/109) | [unicity-aos/aos-ce](https://github.com/unicity-aos/aos-ce) | 🟢 Open |
 | 11 | [Temperature settngs in Celsius when HA is set to fahrenheit](https://github.com/existence-master/Sentient/issues/570) | [existence-master/Sentient](https://github.com/existence-master/Sentient) | 🟢 Open |
 | 12 | [ONNXRuntime won't build](https://github.com/triton-inference-server/server/issues/8906) | [triton-inference-server/server](https://github.com/triton-inference-server/server) | 🟢 Open |
-| 13 | [[Bug]](https://github.com/matomo-org/matomo/issues/25876) | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 🟢 Open |
+| 13 | [[Bug]](https://github.com/matomo-org/matomo/issues/25876) | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 🟡 PR Proposed |
 | 14 | [With dataloader RSS memory consumed by HF datasets monoto...](https://github.com/huggingface/datasets/issues/4883) | [huggingface/datasets](https://github.com/huggingface/datasets) | 🟢 Open |
 <!-- ISSUES:BUGS:END -->
 

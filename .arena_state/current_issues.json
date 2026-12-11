@@ -260,7 +260,7 @@
     "repo": "matomo",
     "number": 25876,
     "category": "bug",
-    "has_pr": false,
+    "has_pr": true,
     "language": "PHP"
   },
   {

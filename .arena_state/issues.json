@@ -37,7 +37,8 @@
           "updated_at": "2026-09-09T15:37:45Z",
           "author": "Eugeny",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 15269,
@@ -50,7 +51,8 @@
           "updated_at": "2026-09-15T16:49:46Z",
           "author": "ZhiHanZ",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Rust"
+          "language": "Rust",
+          "has_pr": false
         },
         {
           "number": 1120,
@@ -63,7 +65,8 @@
           "updated_at": "2026-12-11T10:44:03Z",
           "author": "cjpurackal",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Rust"
+          "language": "Rust",
+          "has_pr": false
         },
         {
           "number": 2592,
@@ -76,7 +79,8 @@
           "updated_at": "2026-11-05T23:03:26Z",
           "author": "MitchTurner",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Rust"
+          "language": "Rust",
+          "has_pr": false
         },
         {
           "number": 438,
@@ -89,7 +93,8 @@
           "updated_at": "2026-12-07T20:11:34Z",
           "author": "msoedov",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 2777,
@@ -102,7 +107,8 @@
           "updated_at": "2026-04-16T09:18:41Z",
           "author": "shaonkabir8",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "JavaScript"
+          "language": "JavaScript",
+          "has_pr": false
         },
         {
           "number": 12201,
@@ -115,7 +121,8 @@
           "updated_at": "2026-10-23T20:25:22Z",
           "author": "andylokandy",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Rust"
+          "language": "Rust",
+          "has_pr": false
         },
         {
           "number": 13062,
@@ -128,7 +135,8 @@
           "updated_at": "2026-11-18T15:41:05Z",
           "author": "ferdymercury",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "C++"
+          "language": "C++",
+          "has_pr": false
         },
         {
           "number": 2390,
@@ -141,7 +149,8 @@
           "updated_at": "2026-07-21T23:12:21Z",
           "author": "frlzk",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Java"
+          "language": "Java",
+          "has_pr": false
         },
         {
           "number": 404,
@@ -154,7 +163,8 @@
           "updated_at": "2026-12-12T05:53:10Z",
           "author": "bw4sz",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 1244,
@@ -167,7 +177,8 @@
           "updated_at": "2026-12-11T13:11:53Z",
           "author": "Arjun31415",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Rust"
+          "language": "Rust",
+          "has_pr": false
         },
         {
           "number": 559,
@@ -180,7 +191,8 @@
           "updated_at": "2026-11-12T22:21:25Z",
           "author": "skrawcz",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Jupyter Notebook"
+          "language": "Jupyter Notebook",
+          "has_pr": false
         },
         {
           "number": 10685,
@@ -193,7 +205,8 @@
           "updated_at": "2026-11-18T08:20:42Z",
           "author": "gghfez",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": null
+          "language": null,
+          "has_pr": false
         },
         {
           "number": 15850,
@@ -206,7 +219,8 @@
           "updated_at": "2026-12-11T00:59:32Z",
           "author": "rtibbles",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 11413,
@@ -219,7 +233,8 @@
           "updated_at": "2026-10-24T11:40:31Z",
           "author": "david-cortes",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "C++"
+          "language": "C++",
+          "has_pr": false
         },
         {
           "number": 3155,
@@ -232,7 +247,8 @@
           "updated_at": "2026-11-25T09:39:34Z",
           "author": "Keavon",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Rust"
+          "language": "Rust",
+          "has_pr": false
         },
         {
           "number": 282,
@@ -245,7 +261,8 @@
           "updated_at": "2026-09-28T12:30:16Z",
           "author": "antimora",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Rust"
+          "language": "Rust",
+          "has_pr": false
         },
         {
           "number": 1828,
@@ -258,7 +275,8 @@
           "updated_at": "2026-11-22T04:36:37Z",
           "author": "aucampia",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 439,
@@ -271,7 +289,8 @@
           "updated_at": "2026-12-07T18:04:36Z",
           "author": "msoedov",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 12402,
@@ -284,7 +303,8 @@
           "updated_at": "2026-12-01T17:17:53Z",
           "author": "9hax",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "C++"
+          "language": "C++",
+          "has_pr": false
         }
       ],
       "bug": [
@@ -299,7 +319,8 @@
           "updated_at": "2026-12-09T21:02:20Z",
           "author": "redotan",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 204,
@@ -312,7 +333,8 @@
           "updated_at": "2026-12-05T19:48:18Z",
           "author": "ChazY11",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 34437,
@@ -325,7 +347,8 @@
           "updated_at": "2026-12-11T09:55:14Z",
           "author": "cakedev0",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 10430,
@@ -338,7 +361,8 @@
           "updated_at": "2026-12-11T10:07:40Z",
           "author": "sublimemonk",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Go"
+          "language": "Go",
+          "has_pr": false
         },
         {
           "number": 965,
@@ -351,7 +375,8 @@
           "updated_at": "2026-11-17T11:15:27Z",
           "author": "StoneCaliber",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Vue"
+          "language": "Vue",
+          "has_pr": false
         },
         {
           "number": 2845,
@@ -364,7 +389,8 @@
           "updated_at": "2026-05-31T06:42:07Z",
           "author": "useredsa",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 921,
@@ -377,7 +403,8 @@
           "updated_at": "2026-04-16T13:58:56Z",
           "author": "qunm00",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Vue"
+          "language": "Vue",
+          "has_pr": false
         },
         {
           "number": 413,
@@ -390,7 +417,8 @@
           "updated_at": "2026-12-12T05:49:49Z",
           "author": "cobase2010",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Rust"
+          "language": "Rust",
+          "has_pr": false
         },
         {
           "number": 31221,
@@ -403,7 +431,8 @@
           "updated_at": "2026-12-12T03:03:26Z",
           "author": "h-enui",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 1801,
@@ -416,7 +445,8 @@
           "updated_at": "2026-07-31T09:50:43Z",
           "author": "nj1973",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 13306,
@@ -429,7 +459,8 @@
           "updated_at": "2026-12-10T20:13:23Z",
           "author": "deviantintegral",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "C++"
+          "language": "C++",
+          "has_pr": false
         },
         {
           "number": 2082,
@@ -442,7 +473,8 @@
           "updated_at": "2026-11-26T06:49:05Z",
           "author": "bagpipe1289",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 3150,
@@ -455,7 +487,8 @@
           "updated_at": "2026-12-11T06:26:52Z",
           "author": "pnicolauc",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 1063,
@@ -468,7 +501,8 @@
           "updated_at": "2026-12-11T13:45:09Z",
           "author": "candicemyt-inria",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Jupyter Notebook"
+          "language": "Jupyter Notebook",
+          "has_pr": false
         }
       ],
       "hard": [
@@ -483,7 +517,8 @@
           "updated_at": "2026-12-05T19:24:56Z",
           "author": "ChazY11",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 6586,
@@ -496,7 +531,8 @@
           "updated_at": "2026-09-02T12:48:32Z",
           "author": "sayakpaul",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 28833,
@@ -509,7 +545,8 @@
           "updated_at": "2026-11-20T10:31:08Z",
           "author": "timhoffm",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 183,
@@ -522,7 +559,8 @@
           "updated_at": "2026-12-05T19:24:51Z",
           "author": "ChazY11",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 9508,
@@ -535,7 +573,8 @@
           "updated_at": "2025-08-10T16:47:50Z",
           "author": "a-r-r-o-w",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 10961,
@@ -548,7 +587,8 @@
           "updated_at": "2026-09-02T05:39:04Z",
           "author": "haseebsaeed",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 2325,
@@ -561,7 +601,8 @@
           "updated_at": "2026-11-05T04:03:28Z",
           "author": "rfink",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 22827,
@@ -574,7 +615,8 @@
           "updated_at": "2026-11-25T03:08:57Z",
           "author": "ogrisel",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 31597,
@@ -587,7 +629,8 @@
           "updated_at": "2026-05-27T13:26:43Z",
           "author": "story645",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 33965,
@@ -600,7 +643,8 @@
           "updated_at": "2026-12-06T09:27:32Z",
           "author": "adam2392",
           "listed_at": "2026-12-11T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         }
       ]
     }

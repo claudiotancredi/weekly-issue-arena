@@ -63,26 +63,26 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 <!-- ISSUES:GFI:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [Can not swipe between workspaces in bottom padding-block ...](https://github.com/zen-browser/desktop/issues/15557) | [zen-browser/desktop](https://github.com/zen-browser/desktop) | 🔴 Closed |
-| 2 | [[discussion] Analyzing a list of tensors stored as interm...](https://github.com/pytorch/pytorch/issues/91692) | [pytorch/pytorch](https://github.com/pytorch/pytorch) | 🔴 Closed |
-| 3 | [docs: translate concept pages to Japanese (.ja.mdx)](https://github.com/xybrid-ai/xybrid/issues/154) | [xybrid-ai/xybrid](https://github.com/xybrid-ai/xybrid) | 🔴 Closed |
-| 4 | [[feature] Removal of KFP dependency in the Executor](https://github.com/kubeflow/pipelines/issues/12090) | [kubeflow/pipelines](https://github.com/kubeflow/pipelines) | 🔴 Closed |
-| 5 | [docs: verify every live document against the code, one su...](https://github.com/apache/maka/issues/3522) | [apache/maka](https://github.com/apache/maka) | 🔴 Closed |
-| 6 | [【推荐内容】合集](https://github.com/jingyaogong/minimind/issues/504) | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🔴 Closed |
-| 7 | [Prometheus: PromLink component tests are flaky](https://github.com/grafana/grafana/issues/74382) | [grafana/grafana](https://github.com/grafana/grafana) | 🔴 Closed |
-| 8 | [[Doc] Update list of winning solutions in data science co...](https://github.com/dmlc/xgboost/issues/6173) | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 🔴 Closed |
-| 9 | [Add valgrind stateless test for check memory leak](https://github.com/databendlabs/databend/issues/5039) | [databendlabs/databend](https://github.com/databendlabs/databend) | 🔴 Closed |
-| 10 | [Expose non-speech-token suppression as an ASR option](https://github.com/xybrid-ai/xybrid/issues/483) | [xybrid-ai/xybrid](https://github.com/xybrid-ai/xybrid) | 🔴 Closed |
-| 11 | [[RFC]: Limit the use of envvars in vLLM](https://github.com/vllm-project/vllm/issues/25700) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 🔴 Closed |
-| 12 | [Enable ruff rule PLW1510 codebase wide](https://github.com/pytorch/pytorch/issues/115016) | [pytorch/pytorch](https://github.com/pytorch/pytorch) | 🔴 Closed |
-| 13 | [[Betatesting] Power tower inspection exercise](https://github.com/JdeRobot/RoboticsAcademy/issues/3463) | [JdeRobot/RoboticsAcademy](https://github.com/JdeRobot/RoboticsAcademy) | 🔴 Closed |
-| 14 | [[feature]: fail lint if keploy/integrations is present in...](https://github.com/keploy/keploy/issues/3035) | [keploy/keploy](https://github.com/keploy/keploy) | 🔴 Closed |
-| 15 | [change the localizer condition identifiers](https://github.com/nilearn/nilearn/issues/2386) | [nilearn/nilearn](https://github.com/nilearn/nilearn) | 🔴 Closed |
-| 16 | [Hot deployment stream-rocketmq MQClientException: The pro...](https://github.com/alibaba/spring-cloud-alibaba/issues/2390) | [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 🔴 Closed |
-| 17 | [Anatomical / Bowsher Prior for emission tomography](https://github.com/deepinv/deepinv/issues/1510) | [deepinv/deepinv](https://github.com/deepinv/deepinv) | 🔴 Closed |
-| 18 | [activeDeadlineSeconds like capability in a job](https://github.com/volcano-sh/volcano/issues/2761) | [volcano-sh/volcano](https://github.com/volcano-sh/volcano) | 🔴 Closed |
-| 19 | [[meta] Add new `HttpSpec` checks](https://github.com/wemake-services/django-modern-rest/issues/1341) | [wemake-services/django-modern-rest](https://github.com/wemake-services/django-modern-rest) | 🔴 Closed |
-| 20 | [DOC: signal: add FIR filter examples](https://github.com/scipy/scipy/issues/4368) | [scipy/scipy](https://github.com/scipy/scipy) | 🔴 Closed |
+| 1 | [Missing option to automatically close tab when connection...](https://github.com/Eugeny/tabby/issues/8062) | [Eugeny/tabby](https://github.com/Eugeny/tabby) | 🟢 Open |
+| 2 | [Feature: allow user to query on spilled storage size on s...](https://github.com/databendlabs/databend/issues/15269) | [databendlabs/databend](https://github.com/databendlabs/databend) | 🟢 Open |
+| 3 | [Clean up #1111 scaffolding: TEMP test name/comment and li...](https://github.com/kornia/kornia-rs/issues/1120) | [kornia/kornia-rs](https://github.com/kornia/kornia-rs) | 🟢 Open |
+| 4 | [Identify all the places we are using `anyhow` on trait in...](https://github.com/FuelLabs/fuel-core/issues/2592) | [FuelLabs/fuel-core](https://github.com/FuelLabs/fuel-core) | 🟢 Open |
+| 5 | [Dogfooding: developer experience (install, CLI, config, d...](https://github.com/msoedov/agentic_security/issues/438) | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | 🟢 Open |
+| 6 | [Documentation Translation (we first need committed transl...](https://github.com/highlightjs/highlight.js/issues/2777) | [highlightjs/highlight.js](https://github.com/highlightjs/highlight.js) | 🟢 Open |
+| 7 | [Refactor: use native async fn in trait syntax](https://github.com/databendlabs/databend/issues/12201) | [databendlabs/databend](https://github.com/databendlabs/databend) | 🟢 Open |
+| 8 | [[GH] Issue Template Fine-Tuning](https://github.com/root-project/root/issues/13062) | [root-project/root](https://github.com/root-project/root) | 🟢 Open |
+| 9 | [Hot deployment stream-rocketmq MQClientException: The pro...](https://github.com/alibaba/spring-cloud-alibaba/issues/2390) | [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 🟢 Open |
+| 10 | [Profile the predict_tile method.](https://github.com/weecology/DeepForest/issues/404) | [weecology/DeepForest](https://github.com/weecology/DeepForest) | 🟢 Open |
+| 11 | [docs: add source links to the API docs hosted on burn.dev](https://github.com/tracel-ai/burn/issues/1244) | [tracel-ai/burn](https://github.com/tracel-ai/burn) | 🟢 Open |
+| 12 | [Hub Contributions Ideas](https://github.com/apache/hamilton/issues/559) | [apache/hamilton](https://github.com/apache/hamilton) | 🟢 Open |
+| 13 | [Feature Request: llama-server hot swapping cvectors via A...](https://github.com/ggml-org/llama.cpp/issues/10685) | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 🟢 Open |
+| 14 | [Return 400 for malformed lesson, course session and atten...](https://github.com/learningequality/kolibri/issues/15850) | [learningequality/kolibri](https://github.com/learningequality/kolibri) | 🟢 Open |
+| 15 | [Make all tutorials multi-language](https://github.com/dmlc/xgboost/issues/11413) | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 🟢 Open |
+| 16 | [Crash in debug mode: dragging a brush layer into a boolea...](https://github.com/GraphiteEditor/Graphite/issues/3155) | [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite) | 🟢 Open |
+| 17 | [docs: provide a cargo-generate starter template](https://github.com/tracel-ai/burn/issues/282) | [tracel-ai/burn](https://github.com/tracel-ai/burn) | 🟢 Open |
+| 18 | [eliminate `rdflib.term.Genid` and `rdflib.term.RDFLibGenid` ](https://github.com/RDFLib/rdflib/issues/1828) | [RDFLib/rdflib](https://github.com/RDFLib/rdflib) | 🟢 Open |
+| 19 | [Dogfooding: reduce test suite bloat and run time](https://github.com/msoedov/agentic_security/issues/439) | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | 🟢 Open |
+| 20 | [Windows: Scroll bar in tab list causes layout shift when ...](https://github.com/zen-browser/desktop/issues/12402) | [zen-browser/desktop](https://github.com/zen-browser/desktop) | 🟢 Open |
 <!-- ISSUES:GFI:END -->
 
 </details>
@@ -93,38 +93,40 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 <!-- ISSUES:BUGS:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [[bug] InputText（minitouch、maatouch、adbinput） 在雷电模拟器使用无效，I...](https://github.com/MaaXYZ/MaaFramework/issues/1495) | [MaaXYZ/MaaFramework](https://github.com/MaaXYZ/MaaFramework) | 🔴 Closed |
-| 2 | [Make AI settings more discoverable](https://github.com/jupyterlab/jupyter-ai/issues/1366) | [jupyterlab/jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | 🔴 Closed |
-| 3 | [MacBook导出视频的时候报错，无法正常导出视频。](https://github.com/openfilm/openfilm/issues/478) | [openfilm/openfilm](https://github.com/openfilm/openfilm) | 🔴 Closed |
-| 4 | [[bug] Neon integration](https://github.com/dyad-sh/dyad/issues/5120) | [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 🔴 Closed |
-| 5 | [KNNImputer returns incorrect feature names with keep_empt...](https://github.com/scikit-learn/scikit-learn/issues/35610) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🔴 Closed |
-| 6 | [Engine-only pause makes Resume return 409 "only a paused ...](https://github.com/BaaRai/ARTEX/issues/981) | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 🔴 Closed |
-| 7 | [[Bug 🐛]: sync-release-matrix.py --fix fails: release/READ...](https://github.com/llm-d/llm-d/issues/3154) | [llm-d/llm-d](https://github.com/llm-d/llm-d) | 🔴 Closed |
-| 8 | [CVAT cloud storage ingestion fails on JPEGs with large RE...](https://github.com/cvat-ai/cvat/issues/10570) | [cvat-ai/cvat](https://github.com/cvat-ai/cvat) | 🔴 Closed |
-| 9 | [Telescope does not show buffers, sometimes](https://github.com/nvim-telescope/telescope.nvim/issues/3698) | [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | 🔴 Closed |
-| 10 | [Make stop and upgrades authoritative before AOS 2026.9.0](https://github.com/unicity-aos/aos-ce/issues/109) | [unicity-aos/aos-ce](https://github.com/unicity-aos/aos-ce) | 🔴 Closed |
-| 11 | [Temperature settngs in Celsius when HA is set to fahrenheit](https://github.com/existence-master/Sentient/issues/570) | [existence-master/Sentient](https://github.com/existence-master/Sentient) | 🔴 Closed |
-| 12 | [ONNXRuntime won't build](https://github.com/triton-inference-server/server/issues/8906) | [triton-inference-server/server](https://github.com/triton-inference-server/server) | 🔴 Closed |
-| 13 | [[Bug]](https://github.com/matomo-org/matomo/issues/25876) | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 🔴 Closed |
-| 14 | [With dataloader RSS memory consumed by HF datasets monoto...](https://github.com/huggingface/datasets/issues/4883) | [huggingface/datasets](https://github.com/huggingface/datasets) | 🔴 Closed |
+| 1 | [Context logger ignores extra context](https://github.com/dagster-io/dagster/issues/29443) | [dagster-io/dagster](https://github.com/dagster-io/dagster) | 🟢 Open |
+| 2 | [[docs] gen_views.py regenerates README.md only, so README...](https://github.com/ChazY11/medradar/issues/204) | [ChazY11/medradar](https://github.com/ChazY11/medradar) | 🟢 Open |
+| 3 | [The PyPI wheel doesn't bundle the right `libgomp` on Linux](https://github.com/scikit-learn/scikit-learn/issues/34437) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
+| 4 | [[Bug]: MCP get_critical_path puts a CONSUMER child of a P...](https://github.com/jaegertracing/jaeger/issues/10430) | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 🟢 Open |
+| 5 | [Blank screen on macOS](https://github.com/kanriapp/kanri/issues/965) | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 🟢 Open |
+| 6 | [`athena.to_parquet` fails when `mode=overwrite_partitions...](https://github.com/aws/aws-sdk-pandas/issues/2845) | [aws/aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) | 🟢 Open |
+| 7 | [Unable to duplicate a card](https://github.com/kanriapp/kanri/issues/921) | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 🟢 Open |
+| 8 | [[Bug] Unstable throughput & lower decode speed vs. PolySt...](https://github.com/magnitudedev/magnitude/issues/413) | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 🟢 Open |
+| 9 | [Some arguments are not working in assetspec](https://github.com/dagster-io/dagster/issues/31221) | [dagster-io/dagster](https://github.com/dagster-io/dagster) | 🟢 Open |
+| 10 | [Sybase row validation fails when white space in key values](https://github.com/GoogleCloudPlatform/professional-services-data-validator/issues/1801) | [GoogleCloudPlatform/professional-services-data-validator](https://github.com/GoogleCloudPlatform/professional-services-data-validator) | 🟢 Open |
+| 11 | [Tab bar text is unreadable when the system changes light ...](https://github.com/zen-browser/desktop/issues/13306) | [zen-browser/desktop](https://github.com/zen-browser/desktop) | 🟢 Open |
+| 12 | [[Bug] dsh-TUI 的 profile 缺少会话服务，Pointy 无法新建任务](https://github.com/ccch1mneyyy/dsh-TUI/issues/2082) | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 🟢 Open |
+| 13 | [Doc Events duplicated configuration from erpnext makes co...](https://github.com/frappe/hrms/issues/3150) | [frappe/hrms](https://github.com/frappe/hrms) | 🟢 Open |
+| 14 | [Delete unused parameters in MultiLabelClassificationContr...](https://github.com/scikit-learn-contrib/MAPIE/issues/1063) | [scikit-learn-contrib/MAPIE](https://github.com/scikit-learn-contrib/MAPIE) | 🟢 Open |
 <!-- ISSUES:BUGS:END -->
 
 </details>
 
 <details>
-<summary> 😓 Hard Issues (8)</summary>
+<summary> 😓 Hard Issues (10)</summary>
 
 <!-- ISSUES:HARD:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [Add KV Cache for Autoregressive Inference](https://github.com/huggingface/diffusers/issues/12600) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🔴 Closed |
-| 2 | [Add friedman's H statistic](https://github.com/scikit-learn/scikit-learn/issues/22383) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🔴 Closed |
-| 3 | [Native categorical splitting enhancements in DecisionTree...](https://github.com/scikit-learn/scikit-learn/issues/33965) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🔴 Closed |
-| 4 | [[Tracker] use micro-conditioning for the SDXL trainers](https://github.com/huggingface/diffusers/issues/6586) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🔴 Closed |
-| 5 | [matplotlib eventplot not shows all the binary data for bi...](https://github.com/matplotlib/matplotlib/issues/20243) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🔴 Closed |
-| 6 | [Document potential traps around Rasterio's multiple envir...](https://github.com/rasterio/rasterio/issues/1270) | [rasterio/rasterio](https://github.com/rasterio/rasterio) | 🔴 Closed |
-| 7 | [[Doc]: incorporate artist architecture content from matpl...](https://github.com/matplotlib/matplotlib/issues/31597) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🔴 Closed |
-| 8 | [Update demo video on adding packages for Using ExecuTorch...](https://github.com/pytorch/executorch/issues/17425) | [pytorch/executorch](https://github.com/pytorch/executorch) | 🔴 Closed |
+| 1 | [[data-source] One source-budget registry, one transport, ...](https://github.com/ChazY11/medradar/issues/187) | [ChazY11/medradar](https://github.com/ChazY11/medradar) | 🟢 Open |
+| 2 | [[Tracker] use micro-conditioning for the SDXL trainers](https://github.com/huggingface/diffusers/issues/6586) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
+| 3 | [[MNT]: Data size consistency checks in _CollectionsWithSizes](https://github.com/matplotlib/matplotlib/issues/28833) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
+| 4 | [[data-source][epic] Re-acquire independent public timesta...](https://github.com/ChazY11/medradar/issues/183) | [ChazY11/medradar](https://github.com/ChazY11/medradar) | 🟢 Open |
+| 5 | [AnimateDiff SparseCtrl RGB does not work as expected](https://github.com/huggingface/diffusers/issues/9508) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
+| 6 | [How to achieve customized polymorphic association in sequ...](https://github.com/sequelize/sequelize/issues/10961) | [sequelize/sequelize](https://github.com/sequelize/sequelize) | 🟢 Open |
+| 7 | [Feature Request:  Ability to get raw sql query](https://github.com/sequelize/sequelize/issues/2325) | [sequelize/sequelize](https://github.com/sequelize/sequelize) | 🟢 Open |
+| 8 | [Improve tests by using global_random_seed fixture to make...](https://github.com/scikit-learn/scikit-learn/issues/22827) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
+| 9 | [[Doc]: incorporate artist architecture content from matpl...](https://github.com/matplotlib/matplotlib/issues/31597) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
+| 10 | [Native categorical splitting enhancements in DecisionTree...](https://github.com/scikit-learn/scikit-learn/issues/33965) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
 <!-- ISSUES:HARD:END -->
 
 </details>

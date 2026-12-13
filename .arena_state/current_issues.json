@@ -268,7 +268,7 @@
     "repo": "MAPIE",
     "number": 1063,
     "category": "bug",
-    "has_pr": false,
+    "has_pr": true,
     "language": "Jupyter Notebook"
   },
   {

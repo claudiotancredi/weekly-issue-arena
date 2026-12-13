@@ -502,7 +502,7 @@
           "author": "candicemyt-inria",
           "listed_at": "2026-12-11T17:00:00+00:00",
           "language": "Jupyter Notebook",
-          "has_pr": false
+          "has_pr": true
         }
       ],
       "hard": [

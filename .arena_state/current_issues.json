@@ -188,7 +188,7 @@
     "repo": "jaeger",
     "number": 10430,
     "category": "bug",
-    "has_pr": false,
+    "has_pr": true,
     "language": "Go"
   },
   {

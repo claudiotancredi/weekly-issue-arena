@@ -98,7 +98,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 3 | [The PyPI wheel doesn't bundle the right `libgomp` on Linux](https://github.com/scikit-learn/scikit-learn/issues/34437) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
 | 4 | [[Bug]: MCP get_critical_path puts a CONSUMER child of a P...](https://github.com/jaegertracing/jaeger/issues/10430) | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 🟢 Open |
 | 5 | [Blank screen on macOS](https://github.com/kanriapp/kanri/issues/965) | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 🟢 Open |
-| 6 | [`athena.to_parquet` fails when `mode=overwrite_partitions...](https://github.com/aws/aws-sdk-pandas/issues/2845) | [aws/aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) | 🟢 Open |
+| 6 | [`athena.to_parquet` fails when `mode=overwrite_partitions...](https://github.com/aws/aws-sdk-pandas/issues/2845) | [aws/aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) | 🟡 PR Proposed |
 | 7 | [Unable to duplicate a card](https://github.com/kanriapp/kanri/issues/921) | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 🟢 Open |
 | 8 | [[Bug] Unstable throughput & lower decode speed vs. PolySt...](https://github.com/magnitudedev/magnitude/issues/413) | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 🟢 Open |
 | 9 | [Some arguments are not working in assetspec](https://github.com/dagster-io/dagster/issues/31221) | [dagster-io/dagster](https://github.com/dagster-io/dagster) | 🟢 Open |

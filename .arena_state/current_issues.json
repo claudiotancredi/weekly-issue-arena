@@ -172,7 +172,7 @@
     "repo": "medradar",
     "number": 204,
     "category": "bug",
-    "has_pr": false,
+    "has_pr": true,
     "language": "Python"
   },
   {

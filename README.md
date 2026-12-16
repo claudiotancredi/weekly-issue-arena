@@ -105,7 +105,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 10 | [Sybase row validation fails when white space in key values](https://github.com/GoogleCloudPlatform/professional-services-data-validator/issues/1801) | [GoogleCloudPlatform/professional-services-data-validator](https://github.com/GoogleCloudPlatform/professional-services-data-validator) | 🟢 Open |
 | 11 | [Tab bar text is unreadable when the system changes light ...](https://github.com/zen-browser/desktop/issues/13306) | [zen-browser/desktop](https://github.com/zen-browser/desktop) | 🟢 Open |
 | 12 | [[Bug] dsh-TUI 的 profile 缺少会话服务，Pointy 无法新建任务](https://github.com/ccch1mneyyy/dsh-TUI/issues/2082) | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 🟢 Open |
-| 13 | [Doc Events duplicated configuration from erpnext makes co...](https://github.com/frappe/hrms/issues/3150) | [frappe/hrms](https://github.com/frappe/hrms) | 🟢 Open |
+| 13 | [Doc Events duplicated configuration from erpnext makes co...](https://github.com/frappe/hrms/issues/3150) | [frappe/hrms](https://github.com/frappe/hrms) | 🔴 Closed |
 | 14 | [Delete unused parameters in MultiLabelClassificationContr...](https://github.com/scikit-learn-contrib/MAPIE/issues/1063) | [scikit-learn-contrib/MAPIE](https://github.com/scikit-learn-contrib/MAPIE) | 🟡 PR Proposed |
 <!-- ISSUES:BUGS:END -->
 

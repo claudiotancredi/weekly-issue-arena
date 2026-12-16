@@ -178,7 +178,7 @@
           "author": "Arjun31415",
           "listed_at": "2026-12-11T17:00:00+00:00",
           "language": "Rust",
-          "has_pr": false
+          "has_pr": true
         },
         {
           "number": 559,
@@ -418,7 +418,8 @@
           "author": "cobase2010",
           "listed_at": "2026-12-11T17:00:00+00:00",
           "language": "Rust",
-          "has_pr": false
+          "has_pr": false,
+          "closed": true
         },
         {
           "number": 31221,

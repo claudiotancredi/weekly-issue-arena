@@ -73,7 +73,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 8 | [[GH] Issue Template Fine-Tuning](https://github.com/root-project/root/issues/13062) | [root-project/root](https://github.com/root-project/root) | 🟢 Open |
 | 9 | [Hot deployment stream-rocketmq MQClientException: The pro...](https://github.com/alibaba/spring-cloud-alibaba/issues/2390) | [alibaba/spring-cloud-alibaba](https://github.com/alibaba/spring-cloud-alibaba) | 🟢 Open |
 | 10 | [Profile the predict_tile method.](https://github.com/weecology/DeepForest/issues/404) | [weecology/DeepForest](https://github.com/weecology/DeepForest) | 🟢 Open |
-| 11 | [docs: add source links to the API docs hosted on burn.dev](https://github.com/tracel-ai/burn/issues/1244) | [tracel-ai/burn](https://github.com/tracel-ai/burn) | 🟢 Open |
+| 11 | [docs: add source links to the API docs hosted on burn.dev](https://github.com/tracel-ai/burn/issues/1244) | [tracel-ai/burn](https://github.com/tracel-ai/burn) | 🟡 PR Proposed |
 | 12 | [Hub Contributions Ideas](https://github.com/apache/hamilton/issues/559) | [apache/hamilton](https://github.com/apache/hamilton) | 🟢 Open |
 | 13 | [Feature Request: llama-server hot swapping cvectors via A...](https://github.com/ggml-org/llama.cpp/issues/10685) | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 🟢 Open |
 | 14 | [Return 400 for malformed lesson, course session and atten...](https://github.com/learningequality/kolibri/issues/15850) | [learningequality/kolibri](https://github.com/learningequality/kolibri) | 🟢 Open |
@@ -100,7 +100,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 5 | [Blank screen on macOS](https://github.com/kanriapp/kanri/issues/965) | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 🟢 Open |
 | 6 | [`athena.to_parquet` fails when `mode=overwrite_partitions...](https://github.com/aws/aws-sdk-pandas/issues/2845) | [aws/aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) | 🟡 PR Proposed |
 | 7 | [Unable to duplicate a card](https://github.com/kanriapp/kanri/issues/921) | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 🟢 Open |
-| 8 | [[Bug] Unstable throughput & lower decode speed vs. PolySt...](https://github.com/magnitudedev/magnitude/issues/413) | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 🟢 Open |
+| 8 | [[Bug] Unstable throughput & lower decode speed vs. PolySt...](https://github.com/magnitudedev/magnitude/issues/413) | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 🔴 Closed |
 | 9 | [Some arguments are not working in assetspec](https://github.com/dagster-io/dagster/issues/31221) | [dagster-io/dagster](https://github.com/dagster-io/dagster) | 🟢 Open |
 | 10 | [Sybase row validation fails when white space in key values](https://github.com/GoogleCloudPlatform/professional-services-data-validator/issues/1801) | [GoogleCloudPlatform/professional-services-data-validator](https://github.com/GoogleCloudPlatform/professional-services-data-validator) | 🟢 Open |
 | 11 | [Tab bar text is unreadable when the system changes light ...](https://github.com/zen-browser/desktop/issues/13306) | [zen-browser/desktop](https://github.com/zen-browser/desktop) | 🟢 Open |

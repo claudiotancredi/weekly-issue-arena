@@ -334,7 +334,8 @@
           "author": "ChazY11",
           "listed_at": "2026-12-11T17:00:00+00:00",
           "language": "Python",
-          "has_pr": true
+          "has_pr": true,
+          "closed": true
         },
         {
           "number": 34437,

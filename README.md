@@ -94,7 +94,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
 | 1 | [Context logger ignores extra context](https://github.com/dagster-io/dagster/issues/29443) | [dagster-io/dagster](https://github.com/dagster-io/dagster) | 🟢 Open |
-| 2 | [[docs] gen_views.py regenerates README.md only, so README...](https://github.com/ChazY11/medradar/issues/204) | [ChazY11/medradar](https://github.com/ChazY11/medradar) | 🟡 PR Proposed |
+| 2 | [[docs] gen_views.py regenerates README.md only, so README...](https://github.com/ChazY11/medradar/issues/204) | [ChazY11/medradar](https://github.com/ChazY11/medradar) | 🔴 Closed |
 | 3 | [The PyPI wheel doesn't bundle the right `libgomp` on Linux](https://github.com/scikit-learn/scikit-learn/issues/34437) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
 | 4 | [[Bug]: MCP get_critical_path puts a CONSUMER child of a P...](https://github.com/jaegertracing/jaeger/issues/10430) | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 🟡 PR Proposed |
 | 5 | [Blank screen on macOS](https://github.com/kanriapp/kanri/issues/965) | [kanriapp/kanri](https://github.com/kanriapp/kanri) | 🟢 Open |

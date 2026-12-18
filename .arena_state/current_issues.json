@@ -4,6 +4,7 @@
     "repo": "secretflow",
     "number": 1865,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -11,6 +12,7 @@
     "repo": "ray",
     "number": 49222,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -18,6 +20,7 @@
     "repo": "eodag",
     "number": 1863,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -25,6 +28,7 @@
     "repo": "LEANN",
     "number": 15,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -32,6 +36,7 @@
     "repo": "sglang-omni",
     "number": 3644,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -39,6 +44,7 @@
     "repo": "pecan",
     "number": 729,
     "category": "gfi",
+    "has_pr": false,
     "language": "R"
   },
   {
@@ -46,6 +52,7 @@
     "repo": "scikit-learn-intelex",
     "number": 2962,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -53,6 +60,7 @@
     "repo": "sentry-python",
     "number": 6416,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -60,6 +68,7 @@
     "repo": "microsoft-ui-xaml",
     "number": 11976,
     "category": "gfi",
+    "has_pr": false,
     "language": "C++"
   },
   {
@@ -67,6 +76,7 @@
     "repo": "vllm",
     "number": 37753,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -74,6 +84,7 @@
     "repo": "VictoriaMetrics",
     "number": 9450,
     "category": "gfi",
+    "has_pr": false,
     "language": "Go"
   },
   {
@@ -81,6 +92,7 @@
     "repo": "nginx",
     "number": 400,
     "category": "gfi",
+    "has_pr": false,
     "language": "C"
   },
   {
@@ -88,6 +100,7 @@
     "repo": "airflow",
     "number": 79263,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -95,6 +108,7 @@
     "repo": "ray",
     "number": 64880,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -102,6 +116,7 @@
     "repo": "TorchJD",
     "number": 665,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -109,6 +124,7 @@
     "repo": "nginx",
     "number": 1356,
     "category": "gfi",
+    "has_pr": false,
     "language": "C"
   },
   {
@@ -116,6 +132,7 @@
     "repo": "pandera",
     "number": 311,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -123,6 +140,7 @@
     "repo": "freefall",
     "number": 163,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -130,6 +148,7 @@
     "repo": "MudBlazor",
     "number": 6121,
     "category": "gfi",
+    "has_pr": false,
     "language": "C#"
   },
   {
@@ -137,6 +156,7 @@
     "repo": "superfile",
     "number": 433,
     "category": "gfi",
+    "has_pr": false,
     "language": "Go"
   },
   {
@@ -144,6 +164,7 @@
     "repo": "OpenBot",
     "number": 886,
     "category": "bug",
+    "has_pr": false,
     "language": "TypeScript"
   },
   {
@@ -151,6 +172,7 @@
     "repo": "ripwire",
     "number": 935,
     "category": "bug",
+    "has_pr": false,
     "language": "C++"
   },
   {
@@ -158,6 +180,7 @@
     "repo": "uv",
     "number": 23931,
     "category": "bug",
+    "has_pr": false,
     "language": "Rust"
   },
   {
@@ -165,6 +188,7 @@
     "repo": "dask",
     "number": 12885,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -172,6 +196,7 @@
     "repo": "ripwire",
     "number": 937,
     "category": "bug",
+    "has_pr": false,
     "language": "C++"
   },
   {
@@ -179,6 +204,7 @@
     "repo": "essentials",
     "number": 2055,
     "category": "bug",
+    "has_pr": false,
     "language": "Kotlin"
   },
   {
@@ -186,6 +212,7 @@
     "repo": "chapel",
     "number": 29849,
     "category": "bug",
+    "has_pr": false,
     "language": "Chapel"
   },
   {
@@ -193,6 +220,7 @@
     "repo": "prowler",
     "number": 13859,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -200,6 +228,7 @@
     "repo": "FreeToken",
     "number": 519,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -207,6 +236,7 @@
     "repo": "cesium-unreal",
     "number": 1706,
     "category": "bug",
+    "has_pr": false,
     "language": "C++"
   },
   {
@@ -214,6 +244,7 @@
     "repo": "chapel",
     "number": 29817,
     "category": "bug",
+    "has_pr": false,
     "language": "Chapel"
   },
   {
@@ -221,6 +252,7 @@
     "repo": "decap-cms",
     "number": 7148,
     "category": "bug",
+    "has_pr": false,
     "language": "JavaScript"
   },
   {
@@ -228,6 +260,7 @@
     "repo": "rasterio",
     "number": 3179,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -235,6 +268,7 @@
     "repo": "wave",
     "number": 2505,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -242,6 +276,7 @@
     "repo": "executorch",
     "number": 17425,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -249,6 +284,7 @@
     "repo": "rasterio",
     "number": 1270,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -256,6 +292,7 @@
     "repo": "diffusers",
     "number": 12600,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -263,6 +300,7 @@
     "repo": "matplotlib",
     "number": 31597,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -270,6 +308,7 @@
     "repo": "rocq",
     "number": 21238,
     "category": "hard",
+    "has_pr": false,
     "language": "OCaml"
   },
   {
@@ -277,6 +316,7 @@
     "repo": "diffusers",
     "number": 6586,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -284,6 +324,7 @@
     "repo": "scikit-learn",
     "number": 22827,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -291,6 +332,7 @@
     "repo": "matplotlib",
     "number": 28833,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -298,6 +340,7 @@
     "repo": "scikit-learn",
     "number": 22383,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -305,6 +348,7 @@
     "repo": "rocq",
     "number": 7210,
     "category": "hard",
+    "has_pr": false,
     "language": "OCaml"
   }
 ]

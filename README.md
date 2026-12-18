@@ -100,7 +100,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 5 | [Go: grouped parameters `a, b int` are counted as one para...](https://github.com/redhat-et/ripwire/issues/937) | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 🟢 Open |
 | 6 | [[Bug]: Wallpaper on AOD: Wallpaper turns black while and ...](https://github.com/sameerasw/essentials/issues/2055) | [sameerasw/essentials](https://github.com/sameerasw/essentials) | 🟢 Open |
 | 7 | [[Bug]: `fn returns aliasing array` pragma doesn't enforce...](https://github.com/chapel-lang/chapel/issues/29849) | [chapel-lang/chapel](https://github.com/chapel-lang/chapel) | 🟢 Open |
-| 8 | [GitHub ruleset patterns are matched differently than on G...](https://github.com/prowler-cloud/prowler/issues/13859) | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | 🟢 Open |
+| 8 | [GitHub ruleset patterns are matched differently than on G...](https://github.com/prowler-cloud/prowler/issues/13859) | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | 🟡 PR Proposed |
 | 9 | [[Bug] Desktop installer fails / breaks when changing inst...](https://github.com/FlashML-org/FreeToken/issues/519) | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 🟢 Open |
 | 10 | [Actors from CesiumSubLevel appear at world origin (screen...](https://github.com/CesiumGS/cesium-unreal/issues/1706) | [CesiumGS/cesium-unreal](https://github.com/CesiumGS/cesium-unreal) | 🟢 Open |
 | 11 | [[Bug]: DynamicLoading checks don't work with clang+gasnet](https://github.com/chapel-lang/chapel/issues/29817) | [chapel-lang/chapel](https://github.com/chapel-lang/chapel) | 🟢 Open |

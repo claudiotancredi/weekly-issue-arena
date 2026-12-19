@@ -97,7 +97,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 2 | [Python: `--callers` misses calls through a package that r...](https://github.com/redhat-et/ripwire/issues/935) | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 🟢 Open |
 | 3 | [Wheel variants: mkl dependency is not installed when the ...](https://github.com/astral-sh/uv/issues/23931) | [astral-sh/uv](https://github.com/astral-sh/uv) | 🟢 Open |
 | 4 | [Critical memory leak on free-threaded Python](https://github.com/dask/dask/issues/12885) | [dask/dask](https://github.com/dask/dask) | 🟢 Open |
-| 5 | [Go: grouped parameters `a, b int` are counted as one para...](https://github.com/redhat-et/ripwire/issues/937) | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 🟢 Open |
+| 5 | [Go: grouped parameters `a, b int` are counted as one para...](https://github.com/redhat-et/ripwire/issues/937) | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 🟡 PR Proposed |
 | 6 | [[Bug]: Wallpaper on AOD: Wallpaper turns black while and ...](https://github.com/sameerasw/essentials/issues/2055) | [sameerasw/essentials](https://github.com/sameerasw/essentials) | 🟢 Open |
 | 7 | [[Bug]: `fn returns aliasing array` pragma doesn't enforce...](https://github.com/chapel-lang/chapel/issues/29849) | [chapel-lang/chapel](https://github.com/chapel-lang/chapel) | 🟢 Open |
 | 8 | [GitHub ruleset patterns are matched differently than on G...](https://github.com/prowler-cloud/prowler/issues/13859) | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | 🟡 PR Proposed |

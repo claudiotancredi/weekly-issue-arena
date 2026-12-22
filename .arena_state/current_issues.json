@@ -196,7 +196,7 @@
     "repo": "ripwire",
     "number": 937,
     "category": "bug",
-    "has_pr": true,
+    "has_pr": false,
     "language": "C++"
   },
   {

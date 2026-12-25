@@ -1,290 +1,268 @@
 [
   {
-    "owner": "secretflow",
-    "repo": "secretflow",
-    "number": 1865,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "ray-project",
-    "repo": "ray",
-    "number": 49222,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "CS-SI",
-    "repo": "eodag",
-    "number": 1863,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "StarTrail-org",
-    "repo": "LEANN",
-    "number": 15,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "sgl-project",
-    "repo": "sglang-omni",
-    "number": 3644,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "PecanProject",
-    "repo": "pecan",
-    "number": 729,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "R"
-  },
-  {
-    "owner": "uxlfoundation",
-    "repo": "scikit-learn-intelex",
-    "number": 2962,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "getsentry",
-    "repo": "sentry-python",
-    "number": 6416,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "microsoft",
-    "repo": "microsoft-ui-xaml",
-    "number": 11976,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "C++"
-  },
-  {
     "owner": "vllm-project",
     "repo": "vllm",
-    "number": 37753,
+    "number": 25700,
     "category": "gfi",
-    "has_pr": false,
     "language": "Python"
   },
   {
-    "owner": "VictoriaMetrics",
-    "repo": "VictoriaMetrics",
-    "number": 9450,
+    "owner": "pydata",
+    "repo": "pydata-sphinx-theme",
+    "number": 1629,
     "category": "gfi",
-    "has_pr": false,
-    "language": "Go"
-  },
-  {
-    "owner": "nginx",
-    "repo": "nginx",
-    "number": 400,
-    "category": "gfi",
-    "has_pr": false,
-    "language": "C"
+    "language": "Python"
   },
   {
     "owner": "apache",
     "repo": "airflow",
-    "number": 79263,
+    "number": 21379,
     "category": "gfi",
-    "has_pr": false,
     "language": "Python"
   },
   {
-    "owner": "ray-project",
-    "repo": "ray",
-    "number": 64880,
+    "owner": "python",
+    "repo": "cpython",
+    "number": 74268,
     "category": "gfi",
-    "has_pr": false,
     "language": "Python"
   },
   {
-    "owner": "SimplexLab",
-    "repo": "TorchJD",
-    "number": 665,
+    "owner": "jingyaogong",
+    "repo": "minimind",
+    "number": 26,
     "category": "gfi",
-    "has_pr": false,
     "language": "Python"
   },
   {
-    "owner": "nginx",
-    "repo": "nginx",
-    "number": 1356,
+    "owner": "apache",
+    "repo": "airflow",
+    "number": 68382,
     "category": "gfi",
-    "has_pr": false,
-    "language": "C"
-  },
-  {
-    "owner": "unionai-oss",
-    "repo": "pandera",
-    "number": 311,
-    "category": "gfi",
-    "has_pr": false,
     "language": "Python"
   },
   {
-    "owner": "walidboulanouar",
-    "repo": "freefall",
-    "number": 163,
+    "owner": "apache",
+    "repo": "arrow",
+    "number": 30923,
     "category": "gfi",
-    "has_pr": false,
+    "language": "C++"
+  },
+  {
+    "owner": "run-llama",
+    "repo": "llama_index",
+    "number": 25002,
+    "category": "gfi",
     "language": "Python"
   },
   {
-    "owner": "MudBlazor",
-    "repo": "MudBlazor",
-    "number": 6121,
+    "owner": "ag2ai",
+    "repo": "faststream",
+    "number": 975,
     "category": "gfi",
-    "has_pr": false,
-    "language": "C#"
+    "language": "Python"
   },
   {
-    "owner": "yorukot",
-    "repo": "superfile",
-    "number": 433,
+    "owner": "swiftlang",
+    "repo": "swift",
+    "number": 43724,
     "category": "gfi",
-    "has_pr": false,
-    "language": "Go"
+    "language": "Swift"
   },
   {
-    "owner": "CopilotKit",
-    "repo": "OpenBot",
-    "number": 886,
-    "category": "bug",
-    "has_pr": false,
+    "owner": "scverse",
+    "repo": "scanpy",
+    "number": 1829,
+    "category": "gfi",
+    "language": "Python"
+  },
+  {
+    "owner": "algorithmicsuperintelligence",
+    "repo": "optillm",
+    "number": 308,
+    "category": "gfi",
+    "language": "Python"
+  },
+  {
+    "owner": "plotly",
+    "repo": "plotly.py",
+    "number": 5632,
+    "category": "gfi",
+    "language": "Python"
+  },
+  {
+    "owner": "stablyai",
+    "repo": "orca",
+    "number": 9300,
+    "category": "gfi",
     "language": "TypeScript"
   },
   {
-    "owner": "redhat-et",
-    "repo": "ripwire",
-    "number": 935,
-    "category": "bug",
-    "has_pr": false,
-    "language": "C++"
-  },
-  {
-    "owner": "astral-sh",
-    "repo": "uv",
-    "number": 23931,
-    "category": "bug",
-    "has_pr": false,
-    "language": "Rust"
-  },
-  {
-    "owner": "dask",
-    "repo": "dask",
-    "number": 12885,
-    "category": "bug",
-    "has_pr": false,
+    "owner": "element-hq",
+    "repo": "synapse",
+    "number": 16214,
+    "category": "gfi",
     "language": "Python"
   },
   {
-    "owner": "redhat-et",
-    "repo": "ripwire",
-    "number": 937,
-    "category": "bug",
-    "has_pr": false,
+    "owner": "apache",
+    "repo": "fesod",
+    "number": 438,
+    "category": "gfi",
+    "language": "Java"
+  },
+  {
+    "owner": "ggml-org",
+    "repo": "llama.cpp",
+    "number": 3957,
+    "category": "gfi",
     "language": "C++"
   },
   {
-    "owner": "sameerasw",
-    "repo": "essentials",
-    "number": 2055,
-    "category": "bug",
-    "has_pr": false,
-    "language": "Kotlin"
-  },
-  {
-    "owner": "chapel-lang",
-    "repo": "chapel",
-    "number": 29849,
-    "category": "bug",
-    "has_pr": false,
-    "language": "Chapel"
-  },
-  {
-    "owner": "prowler-cloud",
-    "repo": "prowler",
-    "number": 13859,
-    "category": "bug",
-    "has_pr": true,
+    "owner": "OWASP",
+    "repo": "Nest",
+    "number": 6084,
+    "category": "gfi",
     "language": "Python"
   },
   {
-    "owner": "FlashML-org",
-    "repo": "FreeToken",
-    "number": 519,
-    "category": "bug",
-    "has_pr": false,
+    "owner": "apache",
+    "repo": "incubator-seata",
+    "number": 4648,
+    "category": "gfi",
+    "language": "Java"
+  },
+  {
+    "owner": "msoedov",
+    "repo": "agentic_security",
+    "number": 684,
+    "category": "gfi",
     "language": "Python"
   },
   {
-    "owner": "CesiumGS",
-    "repo": "cesium-unreal",
-    "number": 1706,
+    "owner": "invoke-ai",
+    "repo": "InvokeAI",
+    "number": 10696,
     "category": "bug",
-    "has_pr": false,
+    "language": "Python"
+  },
+  {
+    "owner": "pytroll",
+    "repo": "satpy",
+    "number": 3608,
+    "category": "bug",
+    "language": "Python"
+  },
+  {
+    "owner": "apache",
+    "repo": "seatunnel",
+    "number": 14293,
+    "category": "bug",
+    "language": "Java"
+  },
+  {
+    "owner": "metasequoiaime",
+    "repo": "msime-windows",
+    "number": 1782,
+    "category": "bug",
     "language": "C++"
   },
   {
-    "owner": "chapel-lang",
-    "repo": "chapel",
-    "number": 29817,
+    "owner": "louislam",
+    "repo": "uptime-kuma",
+    "number": 5580,
     "category": "bug",
-    "has_pr": false,
-    "language": "Chapel"
+    "language": "JavaScript"
+  },
+  {
+    "owner": "huggingface",
+    "repo": "datasets",
+    "number": 4883,
+    "category": "bug",
+    "language": "Python"
   },
   {
     "owner": "decaporg",
     "repo": "decap-cms",
-    "number": 7148,
+    "number": 4147,
     "category": "bug",
-    "has_pr": false,
     "language": "JavaScript"
   },
   {
-    "owner": "rasterio",
-    "repo": "rasterio",
-    "number": 3179,
+    "owner": "getsentry",
+    "repo": "sentry-python",
+    "number": 8608,
     "category": "bug",
-    "has_pr": false,
     "language": "Python"
   },
   {
-    "owner": "h2oai",
-    "repo": "wave",
-    "number": 2505,
+    "owner": "emqx",
+    "repo": "emqx",
+    "number": 20609,
     "category": "bug",
-    "has_pr": false,
+    "language": "Erlang"
+  },
+  {
+    "owner": "mlflow",
+    "repo": "mlflow",
+    "number": 22530,
+    "category": "bug",
     "language": "Python"
   },
   {
-    "owner": "pytorch",
-    "repo": "executorch",
-    "number": 17425,
-    "category": "hard",
-    "has_pr": false,
+    "owner": "microsoft",
+    "repo": "vscode",
+    "number": 349830,
+    "category": "bug",
+    "language": "TypeScript"
+  },
+  {
+    "owner": "webtorrent",
+    "repo": "webtorrent",
+    "number": 703,
+    "category": "bug",
+    "language": "JavaScript"
+  },
+  {
+    "owner": "microsoft",
+    "repo": "vscode-jupyter",
+    "number": 17629,
+    "category": "bug",
+    "language": "TypeScript"
+  },
+  {
+    "owner": "pydata",
+    "repo": "xarray",
+    "number": 12184,
+    "category": "bug",
     "language": "Python"
   },
   {
-    "owner": "rasterio",
-    "repo": "rasterio",
-    "number": 1270,
+    "owner": "sequelize",
+    "repo": "sequelize",
+    "number": 18449,
     "category": "hard",
-    "has_pr": false,
+    "language": "TypeScript"
+  },
+  {
+    "owner": "scikit-learn",
+    "repo": "scikit-learn",
+    "number": 22383,
+    "category": "hard",
+    "language": "Python"
+  },
+  {
+    "owner": "sequelize",
+    "repo": "sequelize",
+    "number": 10961,
+    "category": "hard",
+    "language": "TypeScript"
+  },
+  {
+    "owner": "matplotlib",
+    "repo": "matplotlib",
+    "number": 20243,
+    "category": "hard",
     "language": "Python"
   },
   {
@@ -292,31 +270,13 @@
     "repo": "diffusers",
     "number": 12600,
     "category": "hard",
-    "has_pr": false,
     "language": "Python"
-  },
-  {
-    "owner": "matplotlib",
-    "repo": "matplotlib",
-    "number": 31597,
-    "category": "hard",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "rocq-prover",
-    "repo": "rocq",
-    "number": 21238,
-    "category": "hard",
-    "has_pr": false,
-    "language": "OCaml"
   },
   {
     "owner": "huggingface",
     "repo": "diffusers",
-    "number": 6586,
+    "number": 9508,
     "category": "hard",
-    "has_pr": false,
     "language": "Python"
   },
   {
@@ -324,7 +284,20 @@
     "repo": "scikit-learn",
     "number": 22827,
     "category": "hard",
-    "has_pr": false,
+    "language": "Python"
+  },
+  {
+    "owner": "lightly-ai",
+    "repo": "lightly",
+    "number": 1982,
+    "category": "hard",
+    "language": "Python"
+  },
+  {
+    "owner": "rasterio",
+    "repo": "rasterio",
+    "number": 1270,
+    "category": "hard",
     "language": "Python"
   },
   {
@@ -332,23 +305,6 @@
     "repo": "matplotlib",
     "number": 28833,
     "category": "hard",
-    "has_pr": false,
     "language": "Python"
-  },
-  {
-    "owner": "scikit-learn",
-    "repo": "scikit-learn",
-    "number": 22383,
-    "category": "hard",
-    "has_pr": false,
-    "language": "Python"
-  },
-  {
-    "owner": "rocq-prover",
-    "repo": "rocq",
-    "number": 7210,
-    "category": "hard",
-    "has_pr": false,
-    "language": "OCaml"
   }
 ]

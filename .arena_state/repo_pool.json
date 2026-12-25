@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-18T21:01:25.572582+00:00",
+  "fetched_at": "2026-12-25T21:54:44.283537+00:00",
   "anchor_count": 50,
-  "trending_count": 28,
-  "dynamic_count": 172,
+  "trending_count": 26,
+  "dynamic_count": 174,
   "total_count": 250,
   "repos": [
     {
@@ -256,278 +256,14 @@
       "source": "anchor"
     },
     {
-      "owner": "peach-mitao",
-      "repo": "peach",
-      "source": "trending",
-      "language": "Python"
-    },
-    {
-      "owner": "anhao",
-      "repo": "ai-pose-gallery-zh",
-      "source": "trending",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "apache",
-      "repo": "incubator-seata",
-      "source": "dynamic",
-      "language": "Java"
-    },
-    {
-      "owner": "biopython",
-      "repo": "biopython",
+      "owner": "LMCache",
+      "repo": "LMCache",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "apache",
-      "repo": "seatunnel",
-      "source": "dynamic",
-      "language": "Java"
-    },
-    {
-      "owner": "lima-vm",
-      "repo": "lima",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "experientiallabs",
-      "repo": "experiential",
-      "source": "trending",
-      "language": "Python"
-    },
-    {
-      "owner": "sgl-project",
-      "repo": "sglang-omni",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "CliMA",
-      "repo": "Oceananigans.jl",
-      "source": "dynamic",
-      "language": "Julia"
-    },
-    {
-      "owner": "tortoise",
-      "repo": "tortoise-orm",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "actionless",
-      "repo": "pikaur",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "unionai-oss",
-      "repo": "pandera",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "projectcalico",
-      "repo": "calico",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "Lightning-AI",
-      "repo": "lightning-thunder",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "drahnr",
-      "repo": "cargo-spellcheck",
-      "source": "dynamic",
-      "language": "Rust"
-    },
-    {
-      "owner": "py-why",
-      "repo": "dowhy",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "reservoirpy",
-      "repo": "reservoirpy",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "manaflow-ai",
-      "repo": "cmux",
-      "source": "dynamic",
-      "language": "Swift"
-    },
-    {
-      "owner": "DLR-RM",
-      "repo": "stable-baselines3",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "e2e-inc",
-      "repo": "e2e",
-      "source": "trending",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "keycloak",
-      "repo": "keycloak",
-      "source": "dynamic",
-      "language": "Java"
-    },
-    {
-      "owner": "koordinates",
-      "repo": "kart",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "root-project",
-      "repo": "root",
-      "source": "dynamic",
-      "language": "C++"
-    },
-    {
-      "owner": "grafana",
-      "repo": "grafana",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "SimplexLab",
-      "repo": "TorchJD",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "EnzymeAD",
-      "repo": "Enzyme.jl",
-      "source": "dynamic",
-      "language": "Julia"
-    },
-    {
-      "owner": "TencentCloud",
-      "repo": "Octop",
-      "source": "trending",
-      "language": "Python"
-    },
-    {
-      "owner": "walidboulanouar",
-      "repo": "freefall",
-      "source": "trending",
-      "language": "Python"
-    },
-    {
-      "owner": "anywhere-labs",
-      "repo": "dsh-desktop",
-      "source": "trending",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "GAA-UAM",
-      "repo": "scikit-fda",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "enzoampil",
-      "repo": "fastquant",
-      "source": "dynamic",
-      "language": "Jupyter Notebook"
-    },
-    {
-      "owner": "aiidateam",
-      "repo": "aiida-core",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "rednaga",
-      "repo": "APKiD",
-      "source": "dynamic",
-      "language": "YARA"
-    },
-    {
-      "owner": "actualbudget",
-      "repo": "actual",
-      "source": "dynamic",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "FreshRSS",
-      "repo": "FreshRSS",
-      "source": "dynamic",
-      "language": "PHP"
-    },
-    {
-      "owner": "DuarteSantos8",
-      "repo": "openGym",
-      "source": "trending",
-      "language": "JavaScript"
-    },
-    {
-      "owner": "uxlfoundation",
-      "repo": "scikit-learn-intelex",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "OpenByteInc",
-      "repo": "QuantDinger",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "prowler-cloud",
-      "repo": "prowler",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "skyportal",
-      "repo": "skyportal",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "pybind",
-      "repo": "pybind11",
-      "source": "dynamic",
-      "language": "C++"
-    },
-    {
-      "owner": "elastic",
-      "repo": "logstash",
-      "source": "dynamic",
-      "language": "Java"
-    },
-    {
-      "owner": "yorukot",
-      "repo": "superfile",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "aws",
-      "repo": "aws-emulator",
-      "source": "trending",
-      "language": "Rust"
-    },
-    {
-      "owner": "flyteorg",
-      "repo": "flyte",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "meilisearch",
-      "repo": "meilisearch-python",
+      "owner": "sahibzada-allahyar",
+      "repo": "Formal-Verification-RSI",
       "source": "dynamic",
       "language": "Python"
     },
@@ -538,196 +274,58 @@
       "language": "Rust"
     },
     {
-      "owner": "openbao",
-      "repo": "openbao",
+      "owner": "MustangYM",
+      "repo": "WeChatExtension-ForMac",
       "source": "dynamic",
-      "language": "Go"
+      "language": "Objective-C"
     },
     {
-      "owner": "chapel-lang",
-      "repo": "chapel",
-      "source": "dynamic",
-      "language": "Chapel"
-    },
-    {
-      "owner": "elyra-ai",
-      "repo": "elyra",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "eyaltoledano",
-      "repo": "claude-task-master",
-      "source": "dynamic",
+      "owner": "Fei-Away",
+      "repo": "Codex-Dream-Skin",
+      "source": "trending",
       "language": "JavaScript"
     },
     {
-      "owner": "ShisatoYano",
-      "repo": "AutonomousVehicleControlBeginnersGuide",
+      "owner": "argosopentech",
+      "repo": "argos-translate",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "meta",
-      "repo": "fresco",
-      "source": "dynamic",
-      "language": "Kotlin"
-    },
-    {
-      "owner": "redhat-et",
-      "repo": "ripwire",
-      "source": "dynamic",
-      "language": "C++"
-    },
-    {
-      "owner": "scverse",
-      "repo": "scanpy",
+      "owner": "PyLops",
+      "repo": "pylops",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "buckaroo-data",
-      "repo": "buckaroo",
+      "owner": "mllam",
+      "repo": "neural-lam",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "stac-utils",
-      "repo": "pystac-client",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "rclone",
-      "repo": "rclone",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "wavetermdev",
-      "repo": "waveterm",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "HumanSignal",
-      "repo": "label-studio",
+      "owner": "ant-design",
+      "repo": "ant-design",
       "source": "dynamic",
       "language": "TypeScript"
     },
     {
-      "owner": "Kanaries",
-      "repo": "pygwalker",
+      "owner": "kamu-data",
+      "repo": "kamu-cli",
       "source": "dynamic",
-      "language": "Python"
+      "language": "Rust"
     },
     {
-      "owner": "sameerasw",
-      "repo": "essentials",
+      "owner": "metabase",
+      "repo": "metabase",
       "source": "dynamic",
-      "language": "Kotlin"
+      "language": "Clojure"
     },
     {
-      "owner": "JuliaGaussianProcesses",
-      "repo": "KernelFunctions.jl",
-      "source": "dynamic",
-      "language": "Julia"
-    },
-    {
-      "owner": "sgl-project",
-      "repo": "sglang",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "FlashML-org",
-      "repo": "FreeToken",
-      "source": "trending",
-      "language": "Python"
-    },
-    {
-      "owner": "zalando",
-      "repo": "skipper",
+      "owner": "ergochat",
+      "repo": "ergo",
       "source": "dynamic",
       "language": "Go"
-    },
-    {
-      "owner": "CopilotKit",
-      "repo": "OpenBot",
-      "source": "trending",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "CesiumGS",
-      "repo": "cesium-unreal",
-      "source": "dynamic",
-      "language": "C++"
-    },
-    {
-      "owner": "openssl",
-      "repo": "openssl",
-      "source": "dynamic",
-      "language": "C"
-    },
-    {
-      "owner": "Aletheore",
-      "repo": "Aletheore",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "fairlearn",
-      "repo": "fairlearn",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "inclusionAI",
-      "repo": "cuLA",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "jaegertracing",
-      "repo": "jaeger",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "ly05010419",
-      "repo": "MacNativeGames",
-      "source": "trending",
-      "language": "C"
-    },
-    {
-      "owner": "aws",
-      "repo": "aws-sdk-pandas",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "algorithmicsuperintelligence",
-      "repo": "openevolve",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "triton-inference-server",
-      "repo": "server",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "lmcinnes",
-      "repo": "umap",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "vercel-labs",
-      "repo": "ui",
-      "source": "trending",
-      "language": "TypeScript"
     },
     {
       "owner": "decaporg",
@@ -736,230 +334,122 @@
       "language": "JavaScript"
     },
     {
-      "owner": "nvim-telescope",
-      "repo": "telescope.nvim",
+      "owner": "Flow-Launcher",
+      "repo": "Flow.Launcher",
       "source": "dynamic",
-      "language": "Lua"
+      "language": "C#"
     },
     {
-      "owner": "spiceai",
-      "repo": "spiceai",
+      "owner": "ueberdosis",
+      "repo": "tiptap",
       "source": "dynamic",
-      "language": "Rust"
+      "language": "TypeScript"
     },
     {
-      "owner": "LuxCoreRender",
-      "repo": "BlendLuxCore",
+      "owner": "Nuitka",
+      "repo": "Nuitka",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "GyulyVGC",
-      "repo": "sniffnet",
+      "owner": "openinterpreter",
+      "repo": "openinterpreter",
       "source": "dynamic",
       "language": "Rust"
     },
     {
-      "owner": "simdjson",
-      "repo": "simdjson",
+      "owner": "louislam",
+      "repo": "uptime-kuma",
       "source": "dynamic",
-      "language": "C++"
+      "language": "JavaScript"
     },
     {
-      "owner": "OpenRefine",
-      "repo": "OpenRefine",
+      "owner": "GTNewHorizons",
+      "repo": "GT-New-Horizons-Modpack",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "microsoft",
+      "repo": "agent-lightning",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "pydantic",
+      "repo": "pydantic",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "apache",
+      "repo": "incubator-seata",
       "source": "dynamic",
       "language": "Java"
     },
     {
-      "owner": "cocotb",
-      "repo": "cocotb",
+      "owner": "logseq",
+      "repo": "logseq",
+      "source": "dynamic",
+      "language": "Clojure"
+    },
+    {
+      "owner": "FuelLabs",
+      "repo": "fuels-rs",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "pydata",
+      "repo": "pydata-sphinx-theme",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "LNPANDY",
-      "repo": "NX2Apple",
-      "source": "trending",
-      "language": "Swift"
-    },
-    {
-      "owner": "holoviz",
-      "repo": "panel",
+      "owner": "geonetwork",
+      "repo": "core-geonetwork",
       "source": "dynamic",
-      "language": "Python"
+      "language": "Java"
     },
     {
-      "owner": "AlaSQL",
-      "repo": "alasql",
+      "owner": "OI-wiki",
+      "repo": "OI-wiki",
       "source": "dynamic",
-      "language": "JavaScript"
+      "language": "TypeScript"
     },
     {
-      "owner": "tektoncd",
-      "repo": "pipeline",
+      "owner": "man-group",
+      "repo": "ArcticDB",
+      "source": "dynamic",
+      "language": "C++"
+    },
+    {
+      "owner": "open-telemetry",
+      "repo": "opentelemetry-collector-contrib",
       "source": "dynamic",
       "language": "Go"
     },
     {
-      "owner": "NVIDIA",
-      "repo": "garak",
+      "owner": "ggml-org",
+      "repo": "llama.cpp",
       "source": "dynamic",
-      "language": "Python"
+      "language": "C++"
     },
     {
-      "owner": "google",
-      "repo": "closure-compiler",
-      "source": "dynamic",
-      "language": "JavaScript"
-    },
-    {
-      "owner": "tomasz-tomczyk",
-      "repo": "crit",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "mlcommons",
-      "repo": "croissant",
+      "owner": "alphacep",
+      "repo": "vosk-api",
       "source": "dynamic",
       "language": "Jupyter Notebook"
     },
     {
-      "owner": "yzhao062",
-      "repo": "pyod",
+      "owner": "FluxML",
+      "repo": "Zygote.jl",
       "source": "dynamic",
-      "language": "Python"
+      "language": "Julia"
     },
     {
-      "owner": "OpenMoonRay",
-      "repo": "openmoonray",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "marketcalls",
-      "repo": "openalgo",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "pollen-robotics",
-      "repo": "microduck",
-      "source": "trending",
-      "language": "Rust"
-    },
-    {
-      "owner": "graphhopper",
-      "repo": "graphhopper",
-      "source": "dynamic",
-      "language": "Java"
-    },
-    {
-      "owner": "carbon-app",
-      "repo": "carbon",
-      "source": "dynamic",
-      "language": "JavaScript"
-    },
-    {
-      "owner": "pytorch",
-      "repo": "executorch",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "obsproject",
-      "repo": "obs-studio",
-      "source": "dynamic",
-      "language": "C"
-    },
-    {
-      "owner": "ros-navigation",
-      "repo": "navigation2",
-      "source": "dynamic",
-      "language": "C++"
-    },
-    {
-      "owner": "flwrlabs",
-      "repo": "flower",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "wheresryan22",
-      "repo": "anatomy",
-      "source": "trending",
-      "language": "JavaScript"
-    },
-    {
-      "owner": "moby",
-      "repo": "moby",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "microsoft",
-      "repo": "terminal",
-      "source": "dynamic",
-      "language": "C++"
-    },
-    {
-      "owner": "dotnet",
-      "repo": "aspnetcore",
-      "source": "dynamic",
-      "language": "C#"
-    },
-    {
-      "owner": "elie222",
-      "repo": "rakazo",
-      "source": "trending",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "huggingface",
-      "repo": "dataset-viewer",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "MudBlazor",
-      "repo": "MudBlazor",
-      "source": "dynamic",
-      "language": "C#"
-    },
-    {
-      "owner": "openml",
-      "repo": "openml-python",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "fangwei123456",
-      "repo": "spikingjelly",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "Zagitta",
-      "repo": "gpu-unlock",
-      "source": "trending",
-      "language": "C"
-    },
-    {
-      "owner": "BaaRai",
-      "repo": "ARTEX",
-      "source": "trending",
-      "language": "Go"
-    },
-    {
-      "owner": "pyrefly-org",
-      "repo": "pyrefly",
-      "source": "dynamic",
-      "language": "Rust"
-    },
-    {
-      "owner": "PythonOT",
-      "repo": "POT",
+      "owner": "verl-project",
+      "repo": "verl-omni",
       "source": "dynamic",
       "language": "Python"
     },
@@ -970,94 +460,46 @@
       "language": "Python"
     },
     {
-      "owner": "CS-SI",
-      "repo": "eodag",
+      "owner": "ailia-ai",
+      "repo": "ailia-models",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "kubeflow",
-      "repo": "trainer",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "libracoder",
-      "repo": "kiri",
-      "source": "trending",
-      "language": "Rust"
-    },
-    {
-      "owner": "secretflow",
-      "repo": "secretflow",
+      "owner": "awslabs",
+      "repo": "graphstorm",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "getsentry",
-      "repo": "sentry-python",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "codespell-project",
-      "repo": "codespell",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "grafana",
-      "repo": "k6",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "mattermost",
-      "repo": "mattermost",
-      "source": "dynamic",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "cube-js",
-      "repo": "cube",
-      "source": "dynamic",
-      "language": "Rust"
-    },
-    {
-      "owner": "agentscope-ai",
-      "repo": "agentscope",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "FluxML",
-      "repo": "Zygote.jl",
-      "source": "dynamic",
-      "language": "Julia"
-    },
-    {
-      "owner": "microsoft",
-      "repo": "FLAML",
-      "source": "dynamic",
-      "language": "Jupyter Notebook"
-    },
-    {
-      "owner": "servo",
-      "repo": "servo",
-      "source": "dynamic",
-      "language": "Rust"
-    },
-    {
-      "owner": "isl-org",
-      "repo": "Open3D",
+      "owner": "simdjson",
+      "repo": "simdjson",
       "source": "dynamic",
       "language": "C++"
     },
     {
-      "owner": "jetty",
-      "repo": "jetty.project",
+      "owner": "symfony",
+      "repo": "symfony",
       "source": "dynamic",
-      "language": "Java"
+      "language": "PHP"
+    },
+    {
+      "owner": "Rinzii",
+      "repo": "ccmath",
+      "source": "dynamic",
+      "language": "C++"
+    },
+    {
+      "owner": "argoproj",
+      "repo": "argo-workflows",
+      "source": "dynamic",
+      "language": "Go"
+    },
+    {
+      "owner": "photoview",
+      "repo": "photoview",
+      "source": "dynamic",
+      "language": "Go"
     },
     {
       "owner": "johnkerl",
@@ -1066,26 +508,80 @@
       "language": "Go"
     },
     {
-      "owner": "vllm-project",
-      "repo": "aibrix",
+      "owner": "apache",
+      "repo": "seatunnel",
       "source": "dynamic",
-      "language": "Go"
+      "language": "Java"
     },
     {
-      "owner": "nltk",
-      "repo": "nltk",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "pyodide",
-      "repo": "pyodide",
+      "owner": "firedrakeproject",
+      "repo": "firedrake",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "deepinv",
-      "repo": "deepinv",
+      "owner": "StarlightSearch",
+      "repo": "EmbedAnything",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "georust",
+      "repo": "geo-index",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "jev-chat",
+      "repo": "jev-chat-jarvis",
+      "source": "trending",
+      "language": "Kotlin"
+    },
+    {
+      "owner": "ranxianglei",
+      "repo": "billion-context",
+      "source": "trending",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "deepmodeling",
+      "repo": "deepmd-kit",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "traceloop",
+      "repo": "openllmetry",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "keycloak",
+      "repo": "keycloak",
+      "source": "dynamic",
+      "language": "Java"
+    },
+    {
+      "owner": "microsoft",
+      "repo": "TokenEconomizer",
+      "source": "trending",
+      "language": "Python"
+    },
+    {
+      "owner": "MoonshotAI",
+      "repo": "Kimi-K3",
+      "source": "trending",
+      "language": null
+    },
+    {
+      "owner": "crytic",
+      "repo": "slither",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "UKGovernmentBEIS",
+      "repo": "inspect_ai",
       "source": "dynamic",
       "language": "Python"
     },
@@ -1096,106 +592,118 @@
       "language": "Python"
     },
     {
-      "owner": "tldraw",
-      "repo": "tldraw",
-      "source": "dynamic",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "TeamNewPipe",
-      "repo": "NewPipe",
-      "source": "dynamic",
-      "language": "Java"
-    },
-    {
-      "owner": "IvanMurzak",
-      "repo": "Unity-MCP",
-      "source": "dynamic",
-      "language": "C#"
-    },
-    {
-      "owner": "tryAGI",
-      "repo": "LangChain",
-      "source": "dynamic",
-      "language": "C#"
-    },
-    {
-      "owner": "volcano-sh",
-      "repo": "volcano",
+      "owner": "moby",
+      "repo": "moby",
       "source": "dynamic",
       "language": "Go"
     },
     {
-      "owner": "99designs",
-      "repo": "gqlgen",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "twobirdsfly",
-      "repo": "Hentai-Park",
-      "source": "trending",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "BOINC",
-      "repo": "boinc",
-      "source": "dynamic",
-      "language": "C++"
-    },
-    {
-      "owner": "cvs-health",
-      "repo": "uqlm",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "skuza-oss",
-      "repo": "vodka",
-      "source": "trending",
-      "language": "HLSL"
-    },
-    {
-      "owner": "ansible",
-      "repo": "awx",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "nginx",
-      "repo": "nginx",
+      "owner": "obsproject",
+      "repo": "obs-studio",
       "source": "dynamic",
       "language": "C"
     },
     {
-      "owner": "secretflow",
-      "repo": "kuscia",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "react",
-      "repo": "react-native",
+      "owner": "iree-org",
+      "repo": "iree",
       "source": "dynamic",
       "language": "C++"
     },
     {
-      "owner": "alibaba",
-      "repo": "spring-cloud-alibaba",
-      "source": "dynamic",
-      "language": "Java"
-    },
-    {
-      "owner": "TEN-framework",
-      "repo": "ten-framework",
+      "owner": "spotDL",
+      "repo": "spotify-downloader",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "lit",
-      "repo": "lit",
+      "owner": "swiftlang",
+      "repo": "swift",
+      "source": "dynamic",
+      "language": "Swift"
+    },
+    {
+      "owner": "usebruno",
+      "repo": "bruno",
+      "source": "dynamic",
+      "language": "JavaScript"
+    },
+    {
+      "owner": "anefzaoui",
+      "repo": "misterdownloadmanager",
+      "source": "trending",
+      "language": "Rust"
+    },
+    {
+      "owner": "keplergl",
+      "repo": "kepler.gl",
       "source": "dynamic",
       "language": "TypeScript"
+    },
+    {
+      "owner": "HarnessRouter",
+      "repo": "harnessrouter",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "existence-master",
+      "repo": "Sentient",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "FreshRSS",
+      "repo": "FreshRSS",
+      "source": "dynamic",
+      "language": "PHP"
+    },
+    {
+      "owner": "IBM",
+      "repo": "mcp-context-forge",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "nilearn",
+      "repo": "nilearn",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "algorithmicsuperintelligence",
+      "repo": "optillm",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "monicahq",
+      "repo": "monica",
+      "source": "dynamic",
+      "language": "PHP"
+    },
+    {
+      "owner": "bytewax",
+      "repo": "bytewax",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "TortugaPower",
+      "repo": "BookPlayer",
+      "source": "dynamic",
+      "language": "Swift"
+    },
+    {
+      "owner": "CMB2",
+      "repo": "CMB2",
+      "source": "dynamic",
+      "language": "PHP"
+    },
+    {
+      "owner": "boykopovar",
+      "repo": "AnyPS5",
+      "source": "trending",
+      "language": "C++"
     },
     {
       "owner": "pear-devs",
@@ -1204,32 +712,506 @@
       "language": "TypeScript"
     },
     {
-      "owner": "yetone",
-      "repo": "magpie",
+      "owner": "gopherdata",
+      "repo": "gophernotes",
+      "source": "dynamic",
+      "language": "Go"
+    },
+    {
+      "owner": "scverse",
+      "repo": "scanpy",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "AgnostiqHQ",
+      "repo": "covalent",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "thtbee",
+      "repo": "nectarlink",
       "source": "trending",
-      "language": "Go"
+      "language": "Rust"
     },
     {
-      "owner": "interpretml",
-      "repo": "interpret",
+      "owner": "ag2ai",
+      "repo": "faststream",
       "source": "dynamic",
-      "language": "C++"
+      "language": "Python"
     },
     {
-      "owner": "temporalio",
-      "repo": "temporal",
-      "source": "dynamic",
-      "language": "Go"
-    },
-    {
-      "owner": "growthbook",
-      "repo": "growthbook",
+      "owner": "Eugeny",
+      "repo": "tabby",
       "source": "dynamic",
       "language": "TypeScript"
     },
     {
-      "owner": "h2oai",
-      "repo": "wave",
+      "owner": "open-kitty",
+      "repo": "spec-kitty",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "widgetti",
+      "repo": "solara",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "CliMA",
+      "repo": "Oceananigans.jl",
+      "source": "dynamic",
+      "language": "Julia"
+    },
+    {
+      "owner": "ezEngine",
+      "repo": "ezEngine",
+      "source": "dynamic",
+      "language": "C++"
+    },
+    {
+      "owner": "jj-vcs",
+      "repo": "jj",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "iflytek",
+      "repo": "astron-rpa",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "firecrawl",
+      "repo": "anydoc",
+      "source": "trending",
+      "language": "Rust"
+    },
+    {
+      "owner": "andrewyng",
+      "repo": "openworker",
+      "source": "trending",
+      "language": "Rust"
+    },
+    {
+      "owner": "element-hq",
+      "repo": "synapse",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "reservoirpy",
+      "repo": "reservoirpy",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "nvim-telescope",
+      "repo": "telescope.nvim",
+      "source": "dynamic",
+      "language": "Lua"
+    },
+    {
+      "owner": "FlashML-org",
+      "repo": "FreeToken",
+      "source": "trending",
+      "language": "Python"
+    },
+    {
+      "owner": "chroma-core",
+      "repo": "chroma",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "HeyPuter",
+      "repo": "everything",
+      "source": "trending",
+      "language": "JavaScript"
+    },
+    {
+      "owner": "img2threejs",
+      "repo": "img2threejs",
+      "source": "trending",
+      "language": "Python"
+    },
+    {
+      "owner": "lightly-ai",
+      "repo": "lightly",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "RLinf",
+      "repo": "RLinf",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "pygments",
+      "repo": "pygments",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "JuliaGeo",
+      "repo": "GeometryOps.jl",
+      "source": "dynamic",
+      "language": "Julia"
+    },
+    {
+      "owner": "NVIDIA-NeMo",
+      "repo": "Automodel",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "Albert-Weasker",
+      "repo": "niubigeo",
+      "source": "trending",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "msoedov",
+      "repo": "agentic_security",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "GraphiteEditor",
+      "repo": "Graphite",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "actualbudget",
+      "repo": "actual",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "yugabyte",
+      "repo": "yugabyte-db",
+      "source": "dynamic",
+      "language": "C"
+    },
+    {
+      "owner": "beekeeper-studio",
+      "repo": "beekeeper-studio",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "neomjs",
+      "repo": "neo",
+      "source": "dynamic",
+      "language": "JavaScript"
+    },
+    {
+      "owner": "emqx",
+      "repo": "emqx",
+      "source": "dynamic",
+      "language": "Erlang"
+    },
+    {
+      "owner": "cube-js",
+      "repo": "cube",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "Django-CRM",
+      "repo": "Django-CRM",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "NandhaKishorM",
+      "repo": "laya",
+      "source": "trending",
+      "language": "Python"
+    },
+    {
+      "owner": "getsentry",
+      "repo": "sentry-python",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "4paradigm",
+      "repo": "OpenMLDB",
+      "source": "dynamic",
+      "language": "C++"
+    },
+    {
+      "owner": "EnzymeAD",
+      "repo": "Enzyme.jl",
+      "source": "dynamic",
+      "language": "Julia"
+    },
+    {
+      "owner": "isl-org",
+      "repo": "Open3D",
+      "source": "dynamic",
+      "language": "C++"
+    },
+    {
+      "owner": "ghostfolio",
+      "repo": "ghostfolio",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "storytold",
+      "repo": "wordcraft",
+      "source": "trending",
+      "language": "Rust"
+    },
+    {
+      "owner": "koordinates",
+      "repo": "kart",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "ACE-Music",
+      "repo": "ACE-Music-V1-Flash",
+      "source": "trending",
+      "language": "Python"
+    },
+    {
+      "owner": "Ebony-Vinyl",
+      "repo": "dsh-our-free-model",
+      "source": "trending",
+      "language": "JavaScript"
+    },
+    {
+      "owner": "skypilot-org",
+      "repo": "skypilot",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "brainiak",
+      "repo": "brainiak",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "storytold",
+      "repo": "cadcraft",
+      "source": "trending",
+      "language": "Rust"
+    },
+    {
+      "owner": "metasequoiaime",
+      "repo": "msime-windows",
+      "source": "dynamic",
+      "language": "C++"
+    },
+    {
+      "owner": "seisbench",
+      "repo": "seisbench",
+      "source": "dynamic",
+      "language": "Jupyter Notebook"
+    },
+    {
+      "owner": "GPflow",
+      "repo": "GPflow",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "TencentCloud",
+      "repo": "Octop",
+      "source": "trending",
+      "language": "Python"
+    },
+    {
+      "owner": "LeelaChessZero",
+      "repo": "lc0",
+      "source": "dynamic",
+      "language": "C++"
+    },
+    {
+      "owner": "elie222",
+      "repo": "rakazo",
+      "source": "trending",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "awesomedata",
+      "repo": "apd-core",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "tauri-apps",
+      "repo": "tauri",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "infection",
+      "repo": "infection",
+      "source": "dynamic",
+      "language": "PHP"
+    },
+    {
+      "owner": "cartography-cncf",
+      "repo": "cartography",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "WeblateOrg",
+      "repo": "weblate",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "tensorpass",
+      "repo": "aiconnect",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "netket",
+      "repo": "netket",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "developmentseed",
+      "repo": "async-geotiff",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "kserve",
+      "repo": "kserve",
+      "source": "dynamic",
+      "language": "Go"
+    },
+    {
+      "owner": "pymc-labs",
+      "repo": "CausalPy",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "enzoampil",
+      "repo": "fastquant",
+      "source": "dynamic",
+      "language": "Jupyter Notebook"
+    },
+    {
+      "owner": "goharbor",
+      "repo": "harbor",
+      "source": "dynamic",
+      "language": "Go"
+    },
+    {
+      "owner": "ImranR98",
+      "repo": "Obtainium",
+      "source": "dynamic",
+      "language": "Dart"
+    },
+    {
+      "owner": "OWASP",
+      "repo": "Nest",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "lightly-ai",
+      "repo": "lightly-train",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "jingyaogong",
+      "repo": "minimind",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "apitrace",
+      "repo": "apitrace",
+      "source": "dynamic",
+      "language": "C++"
+    },
+    {
+      "owner": "volcano-sh",
+      "repo": "volcano",
+      "source": "dynamic",
+      "language": "Go"
+    },
+    {
+      "owner": "xtermjs",
+      "repo": "xterm.js",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "aramis-lab",
+      "repo": "clinica",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "langchain-ai",
+      "repo": "langgraph",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "GyulyVGC",
+      "repo": "sniffnet",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "microsoft",
+      "repo": "vscode-jupyter",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "webtorrent",
+      "repo": "webtorrent",
+      "source": "dynamic",
+      "language": "JavaScript"
+    },
+    {
+      "owner": "CopilotKit",
+      "repo": "CopilotKit",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "Meesho",
+      "repo": "BharatMLStack",
+      "source": "dynamic",
+      "language": "Go"
+    },
+    {
+      "owner": "llmware-ai",
+      "repo": "llmware",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "ovg-project",
+      "repo": "kvcached",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "huggingface",
+      "repo": "dataset-viewer",
       "source": "dynamic",
       "language": "Python"
     },
@@ -1240,34 +1222,28 @@
       "language": "Python"
     },
     {
-      "owner": "storytold",
-      "repo": "gridcraft",
+      "owner": "LNPANDY",
+      "repo": "NX2Apple",
       "source": "trending",
-      "language": "Rust"
+      "language": "Swift"
     },
     {
-      "owner": "VictoriaMetrics",
-      "repo": "VictoriaMetrics",
+      "owner": "sigma67",
+      "repo": "ytmusicapi",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "apache",
+      "repo": "fesod",
+      "source": "dynamic",
+      "language": "Java"
+    },
+    {
+      "owner": "wavetermdev",
+      "repo": "waveterm",
       "source": "dynamic",
       "language": "Go"
-    },
-    {
-      "owner": "zeroclaw-labs",
-      "repo": "zeroclaw",
-      "source": "dynamic",
-      "language": "Rust"
-    },
-    {
-      "owner": "DynamoRIO",
-      "repo": "dynamorio",
-      "source": "dynamic",
-      "language": "C"
-    },
-    {
-      "owner": "processing",
-      "repo": "p5.js",
-      "source": "dynamic",
-      "language": "JavaScript"
     },
     {
       "owner": "docker",
@@ -1276,142 +1252,70 @@
       "language": "Go"
     },
     {
-      "owner": "NVIDIA",
-      "repo": "DALI",
+      "owner": "zsviczian",
+      "repo": "obsidian-excalidraw-plugin",
       "source": "dynamic",
-      "language": "C++"
+      "language": "TypeScript"
     },
     {
-      "owner": "ponylang",
-      "repo": "ponyc",
+      "owner": "scikit-learn-contrib",
+      "repo": "MAPIE",
       "source": "dynamic",
-      "language": "Pony"
+      "language": "Jupyter Notebook"
     },
     {
-      "owner": "visjs",
-      "repo": "vis-network",
-      "source": "dynamic",
-      "language": "JavaScript"
-    },
-    {
-      "owner": "rocq-prover",
-      "repo": "rocq",
-      "source": "dynamic",
-      "language": "OCaml"
-    },
-    {
-      "owner": "vylor",
-      "repo": "rioxarray",
+      "owner": "repology",
+      "repo": "repology-updater",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "functime-org",
-      "repo": "functime",
+      "owner": "stablyai",
+      "repo": "orca",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "a-r-j",
+      "repo": "graphein",
+      "source": "dynamic",
+      "language": "Jupyter Notebook"
+    },
+    {
+      "owner": "OpenMoonRay",
+      "repo": "openmoonray",
       "source": "dynamic",
       "language": "Python"
     },
     {
       "owner": "microsoft",
-      "repo": "microsoft-ui-xaml",
-      "source": "dynamic",
-      "language": "C++"
-    },
-    {
-      "owner": "weecology",
-      "repo": "DeepForest",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "darkreader",
-      "repo": "darkreader",
+      "repo": "responsible-ai-toolbox",
       "source": "dynamic",
       "language": "TypeScript"
     },
     {
-      "owner": "alibaba",
-      "repo": "pipcook",
+      "owner": "w3c",
+      "repo": "csswg-drafts",
       "source": "dynamic",
-      "language": "TypeScript"
+      "language": "HTML"
     },
     {
-      "owner": "litestar-org",
-      "repo": "litestar",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "maks-sh",
-      "repo": "scikit-uplift",
+      "owner": "gee-community",
+      "repo": "geetools",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "online-ml",
-      "repo": "river",
+      "owner": "ianyh",
+      "repo": "Amethyst",
       "source": "dynamic",
-      "language": "Python"
+      "language": "Swift"
     },
     {
-      "owner": "alphacep",
-      "repo": "vosk-api",
+      "owner": "xeokit",
+      "repo": "xeokit-sdk",
       "source": "dynamic",
-      "language": "Jupyter Notebook"
-    },
-    {
-      "owner": "ueberdosis",
-      "repo": "tiptap",
-      "source": "dynamic",
-      "language": "TypeScript"
-    },
-    {
-      "owner": "NandhaKishorM",
-      "repo": "laya",
-      "source": "trending",
-      "language": "Python"
-    },
-    {
-      "owner": "modelscope",
-      "repo": "ms-swift",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "freedomofpress",
-      "repo": "dangerzone",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "nolabs-ai",
-      "repo": "deepfabric",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "radareorg",
-      "repo": "radare2",
-      "source": "dynamic",
-      "language": "C"
-    },
-    {
-      "owner": "StarTrail-org",
-      "repo": "LEANN",
-      "source": "dynamic",
-      "language": "Python"
-    },
-    {
-      "owner": "PecanProject",
-      "repo": "pecan",
-      "source": "dynamic",
-      "language": "R"
-    },
-    {
-      "owner": "camel-ai",
-      "repo": "camel",
-      "source": "dynamic",
-      "language": "Python"
+      "language": "HTML"
     },
     {
       "owner": "openbot-hub",
@@ -1420,34 +1324,130 @@
       "language": "TypeScript"
     },
     {
-      "owner": "dotnet",
-      "repo": "machinelearning",
-      "source": "dynamic",
-      "language": "C#"
-    },
-    {
-      "owner": "iflytek",
-      "repo": "astron-rpa",
+      "owner": "meta",
+      "repo": "prophet",
       "source": "dynamic",
       "language": "Python"
     },
     {
-      "owner": "togg53192-cmd",
-      "repo": "jailbreaks",
-      "source": "trending",
-      "language": null
+      "owner": "oils-for-unix",
+      "repo": "oils",
+      "source": "dynamic",
+      "language": "Python"
     },
     {
-      "owner": "horizon-rust",
-      "repo": "horizon",
-      "source": "trending",
+      "owner": "sequelize",
+      "repo": "sequelize",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "tomas-gajarsky",
+      "repo": "facetorch",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "Ruben2776",
+      "repo": "PicView",
+      "source": "dynamic",
+      "language": "C#"
+    },
+    {
+      "owner": "mljar",
+      "repo": "mljar-supervised",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "vespa-engine",
+      "repo": "vespa",
+      "source": "dynamic",
+      "language": "Java"
+    },
+    {
+      "owner": "ankitects",
+      "repo": "anki",
+      "source": "dynamic",
       "language": "Rust"
     },
     {
-      "owner": "microsoft",
-      "repo": "SynapseML",
+      "owner": "libgdx",
+      "repo": "libgdx",
       "source": "dynamic",
-      "language": "Scala"
+      "language": "Java"
+    },
+    {
+      "owner": "guillaumemeyer",
+      "repo": "watermarks-remover",
+      "source": "trending",
+      "language": "Python"
+    },
+    {
+      "owner": "invoke-ai",
+      "repo": "InvokeAI",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "pwa-builder",
+      "repo": "PWABuilder",
+      "source": "dynamic",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "StaysUp",
+      "repo": "agentbus",
+      "source": "dynamic",
+      "language": "Go"
+    },
+    {
+      "owner": "TeamNewPipe",
+      "repo": "NewPipe",
+      "source": "dynamic",
+      "language": "Java"
+    },
+    {
+      "owner": "yetone",
+      "repo": "magpie",
+      "source": "trending",
+      "language": "Go"
+    },
+    {
+      "owner": "CopilotKit",
+      "repo": "OpenBot",
+      "source": "trending",
+      "language": "TypeScript"
+    },
+    {
+      "owner": "shuxiachai",
+      "repo": "academic-commercialization-agent",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "rust-ml",
+      "repo": "linfa",
+      "source": "dynamic",
+      "language": "Rust"
+    },
+    {
+      "owner": "Talmaj",
+      "repo": "onnx2pytorch",
+      "source": "dynamic",
+      "language": "Python"
+    },
+    {
+      "owner": "tomasz-tomczyk",
+      "repo": "crit",
+      "source": "dynamic",
+      "language": "Go"
+    },
+    {
+      "owner": "CTFd",
+      "repo": "CTFd",
+      "source": "dynamic",
+      "language": "Python"
     },
     {
       "owner": "ccfos",

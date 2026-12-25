@@ -63,26 +63,26 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 <!-- ISSUES:GFI:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [【文档季】【SECRETFLOW】验证文档「用户指南-预处理-WOE编码」](https://github.com/secretflow/secretflow/issues/1865) | [secretflow/secretflow](https://github.com/secretflow/secretflow) | 🟢 Open |
-| 2 | [Core Bad environment variable format cause segfault on im...](https://github.com/ray-project/ray/issues/49222) | [ray-project/ray](https://github.com/ray-project/ray) | 🟢 Open |
-| 3 | [ruff usage](https://github.com/CS-SI/eodag/issues/1863) | [CS-SI/eodag](https://github.com/CS-SI/eodag) | 🟢 Open |
-| 4 | [[TODO] Long term: Add More MCP application support and mo...](https://github.com/StarTrail-org/LEANN/issues/15) | [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | 🟢 Open |
-| 5 | [[Voxt] Voxt Feedback](https://github.com/sgl-project/sglang-omni/issues/3644) | [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni) | 🟢 Open |
-| 6 | [Fix hack in trait.lookup function](https://github.com/PecanProject/pecan/issues/729) | [PecanProject/pecan](https://github.com/PecanProject/pecan) | 🟢 Open |
-| 7 | [Implement distributed KNN `.predict_proba()` through `mpi...](https://github.com/uxlfoundation/scikit-learn-intelex/issues/2962) | [uxlfoundation/scikit-learn-intelex](https://github.com/uxlfoundation/scikit-learn-intelex) | 🟢 Open |
-| 8 | [Create an enum for possible `gen_ai.operation.name` values](https://github.com/getsentry/sentry-python/issues/6416) | [getsentry/sentry-python](https://github.com/getsentry/sentry-python) | 🟢 Open |
-| 9 | [Lifetime Stree Test Optimizaton](https://github.com/microsoft/microsoft-ui-xaml/issues/11976) | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 🟢 Open |
-| 10 | [[Feature]: Unify MoE "Oracles" with Class Structure](https://github.com/vllm-project/vllm/issues/37753) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 🟢 Open |
-| 11 | [Rollup queries can never use more than 25% of available m...](https://github.com/VictoriaMetrics/VictoriaMetrics/issues/9450) | [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | 🟢 Open |
-| 12 | [Add Support for the current Syslog Protocol (RFC 5424)](https://github.com/nginx/nginx/issues/400) | [nginx/nginx](https://github.com/nginx/nginx) | 🟢 Open |
-| 13 | [Document using Unity Ontology tools from Airflow agents w...](https://github.com/apache/airflow/issues/79263) | [apache/airflow](https://github.com/apache/airflow) | 🟢 Open |
-| 14 | [[Data] Unity Catalog Delta Table Reads Won't Work with GC...](https://github.com/ray-project/ray/issues/64880) | [ray-project/ray](https://github.com/ray-project/ray) | 🟢 Open |
-| 15 | [Aggregator tracker](https://github.com/SimplexLab/TorchJD/issues/665) | [SimplexLab/TorchJD](https://github.com/SimplexLab/TorchJD) | 🟢 Open |
-| 16 | [`error_page` for HTTP 413 doesn't work with HTTP/2 or HTTP/3](https://github.com/nginx/nginx/issues/1356) | [nginx/nginx](https://github.com/nginx/nginx) | 🟢 Open |
-| 17 | [Replace instances of pa.PandasDtype enum with python, num...](https://github.com/unionai-oss/pandera/issues/311) | [unionai-oss/pandera](https://github.com/unionai-oss/pandera) | 🟢 Open |
-| 18 | [Docs: MCP setup for more clients, and an MCP registry entry](https://github.com/walidboulanouar/freefall/issues/163) | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 🟢 Open |
-| 19 | [Allow HTML for helper text in fields](https://github.com/MudBlazor/MudBlazor/issues/6121) | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 🟢 Open |
-| 20 | [filtering directories,  hiding some panel](https://github.com/yorukot/superfile/issues/433) | [yorukot/superfile](https://github.com/yorukot/superfile) | 🟢 Open |
+| 1 | [[RFC]: Limit the use of envvars in vLLM](https://github.com/vllm-project/vllm/issues/25700) | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 🟢 Open |
+| 2 | [many users struggle with version switcher/banner handling](https://github.com/pydata/pydata-sphinx-theme/issues/1629) | [pydata/pydata-sphinx-theme](https://github.com/pydata/pydata-sphinx-theme) | 🟢 Open |
+| 3 | [Databricks: sensor for jobs](https://github.com/apache/airflow/issues/21379) | [apache/airflow](https://github.com/apache/airflow) | 🟢 Open |
+| 4 | [hide command prompt when using subprocess.Popen with shel...](https://github.com/python/cpython/issues/74268) | [python/cpython](https://github.com/python/cpython) | 🟢 Open |
+| 5 | [不是Issue，一点个人训练minimind的记录](https://github.com/jingyaogong/minimind/issues/26) | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🟢 Open |
+| 6 | [Connection port field does not validate that the value is...](https://github.com/apache/airflow/issues/68382) | [apache/airflow](https://github.com/apache/airflow) | 🟢 Open |
+| 7 | [NotImplemented: serializing ExampleFunctionOptionsType to...](https://github.com/apache/arrow/issues/30923) | [apache/arrow](https://github.com/apache/arrow) | 🟢 Open |
+| 8 | [Docs proposal: 'Waiting on the outside world' checklist s...](https://github.com/run-llama/llama_index/issues/25002) | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 🟢 Open |
+| 9 | [Feature: use aio_pika.Pool to connect RMQ](https://github.com/ag2ai/faststream/issues/975) | [ag2ai/faststream](https://github.com/ag2ai/faststream) | 🟢 Open |
+| 10 | [[SR-1111] Non-optimized builds should avoid redundant thi...](https://github.com/swiftlang/swift/issues/43724) | [swiftlang/swift](https://github.com/swiftlang/swift) | 🟢 Open |
+| 11 | [Minimum cell cutoff in sc.pl.dotplot](https://github.com/scverse/scanpy/issues/1829) | [scverse/scanpy](https://github.com/scverse/scanpy) | 🟢 Open |
+| 12 | [[Feature] Anthropic-compatible API](https://github.com/algorithmicsuperintelligence/optillm/issues/308) | [algorithmicsuperintelligence/optillm](https://github.com/algorithmicsuperintelligence/optillm) | 🟢 Open |
+| 13 | [[BUG]: TOZEROY FILL IS FILLING AREAS OF THE PLOT THAT HAS...](https://github.com/plotly/plotly.py/issues/5632) | [plotly/plotly.py](https://github.com/plotly/plotly.py) | 🟢 Open |
+| 14 | [Windows & WSL: performance audit and improvement pass](https://github.com/stablyai/orca/issues/9300) | [stablyai/orca](https://github.com/stablyai/orca) | 🟢 Open |
+| 15 | [Update docs about Synapse from Debian's repos](https://github.com/element-hq/synapse/issues/16214) | [element-hq/synapse](https://github.com/element-hq/synapse) | 🟢 Open |
+| 16 | [Perhaps we can add the spotless-maven-plugin to standardi...](https://github.com/apache/fesod/issues/438) | [apache/fesod](https://github.com/apache/fesod) | 🟢 Open |
+| 17 | [GGUF endianness cannot be determined from GGUF itself](https://github.com/ggml-org/llama.cpp/issues/3957) | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 🟢 Open |
+| 18 | [Program edit page redirects non-admins to a 404 page](https://github.com/OWASP/Nest/issues/6084) | [OWASP/Nest](https://github.com/OWASP/Nest) | 🟢 Open |
+| 19 | [optimize:优化seata-server日志采集配置](https://github.com/apache/incubator-seata/issues/4648) | [apache/incubator-seata](https://github.com/apache/incubator-seata) | 🟢 Open |
+| 20 | [Poisoned resources: put the attack in more HTTP headers](https://github.com/msoedov/agentic_security/issues/684) | [msoedov/agentic_security](https://github.com/msoedov/agentic_security) | 🟢 Open |
 <!-- ISSUES:GFI:END -->
 
 </details>
@@ -93,20 +93,20 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 <!-- ISSUES:BUGS:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [The post-connect check can withdraw a working connection ...](https://github.com/CopilotKit/OpenBot/issues/886) | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 🟢 Open |
-| 2 | [Python: `--callers` misses calls through a package that r...](https://github.com/redhat-et/ripwire/issues/935) | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 🟢 Open |
-| 3 | [Wheel variants: mkl dependency is not installed when the ...](https://github.com/astral-sh/uv/issues/23931) | [astral-sh/uv](https://github.com/astral-sh/uv) | 🟢 Open |
-| 4 | [Critical memory leak on free-threaded Python](https://github.com/dask/dask/issues/12885) | [dask/dask](https://github.com/dask/dask) | 🟢 Open |
-| 5 | [Go: grouped parameters `a, b int` are counted as one para...](https://github.com/redhat-et/ripwire/issues/937) | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) | 🟢 Open |
-| 6 | [[Bug]: Wallpaper on AOD: Wallpaper turns black while and ...](https://github.com/sameerasw/essentials/issues/2055) | [sameerasw/essentials](https://github.com/sameerasw/essentials) | 🟢 Open |
-| 7 | [[Bug]: `fn returns aliasing array` pragma doesn't enforce...](https://github.com/chapel-lang/chapel/issues/29849) | [chapel-lang/chapel](https://github.com/chapel-lang/chapel) | 🟢 Open |
-| 8 | [GitHub ruleset patterns are matched differently than on G...](https://github.com/prowler-cloud/prowler/issues/13859) | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | 🟡 PR Proposed |
-| 9 | [[Bug] Desktop installer fails / breaks when changing inst...](https://github.com/FlashML-org/FreeToken/issues/519) | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 🟢 Open |
-| 10 | [Actors from CesiumSubLevel appear at world origin (screen...](https://github.com/CesiumGS/cesium-unreal/issues/1706) | [CesiumGS/cesium-unreal](https://github.com/CesiumGS/cesium-unreal) | 🟢 Open |
-| 11 | [[Bug]: DynamicLoading checks don't work with clang+gasnet](https://github.com/chapel-lang/chapel/issues/29817) | [chapel-lang/chapel](https://github.com/chapel-lang/chapel) | 🟢 Open |
-| 12 | [Published content not listed in their collection UI](https://github.com/decaporg/decap-cms/issues/7148) | [decaporg/decap-cms](https://github.com/decaporg/decap-cms) | 🟢 Open |
-| 13 | [Rotated rasters and bounds](https://github.com/rasterio/rasterio/issues/3179) | [rasterio/rasterio](https://github.com/rasterio/rasterio) | 🟢 Open |
-| 14 | [Security vulnerability disclosure request — CVE-2026-35774](https://github.com/h2oai/wave/issues/2505) | [h2oai/wave](https://github.com/h2oai/wave) | 🟢 Open |
+| 1 | [[bug]: Atlas Cloud can submit and bill an image job again...](https://github.com/invoke-ai/InvokeAI/issues/10696) | [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 🟢 Open |
+| 2 | [LuminanceSharpeningCompositor (`vis_sharpened_ir`) produc...](https://github.com/pytroll/satpy/issues/3608) | [pytroll/satpy](https://github.com/pytroll/satpy) | 🟢 Open |
+| 3 | [[Bug][Connector-V2][FakeSource] Out-of-range TINYINT and ...](https://github.com/apache/seatunnel/issues/14293) | [apache/seatunnel](https://github.com/apache/seatunnel) | 🟢 Open |
+| 4 | [[Bug] 全拼混入简拼时 Trigram、神经网络、octagram 语法模型均不参与整句组句，仅剩 Unigr...](https://github.com/metasequoiaime/msime-windows/issues/1782) | [metasequoiaime/msime-windows](https://github.com/metasequoiaime/msime-windows) | 🟢 Open |
+| 5 | [[Bug] Custom Webhooks cannot receive custom request bodie...](https://github.com/louislam/uptime-kuma/issues/5580) | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 🟢 Open |
+| 6 | [With dataloader RSS memory consumed by HF datasets monoto...](https://github.com/huggingface/datasets/issues/4883) | [huggingface/datasets](https://github.com/huggingface/datasets) | 🟢 Open |
+| 7 | [Bug: Editor fields not updating when linking between page...](https://github.com/decaporg/decap-cms/issues/4147) | [decaporg/decap-cms](https://github.com/decaporg/decap-cms) | 🟢 Open |
+| 8 | [Google GenAI integration reports exceptions the app catch...](https://github.com/getsentry/sentry-python/issues/8608) | [getsentry/sentry-python](https://github.com/getsentry/sentry-python) | 🟢 Open |
+| 9 | [use_username_as_clientid does not enforce client ID bindi...](https://github.com/emqx/emqx/issues/20609) | [emqx/emqx](https://github.com/emqx/emqx) | 🟢 Open |
+| 10 | [[BUG] Unclear how to use expectations with custom session...](https://github.com/mlflow/mlflow/issues/22530) | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 🟢 Open |
+| 11 | [Open in VS Code from Agents creates a second WSL dev cont...](https://github.com/microsoft/vscode/issues/349830) | [microsoft/vscode](https://github.com/microsoft/vscode) | 🟢 Open |
+| 12 | [`maxConns` option is ignored for incoming connections](https://github.com/webtorrent/webtorrent/issues/703) | [webtorrent/webtorrent](https://github.com/webtorrent/webtorrent) | 🟢 Open |
+| 13 | [Error: [UriError]: Scheme is missing: {scheme: "", author...](https://github.com/microsoft/vscode-jupyter/issues/17629) | [microsoft/vscode-jupyter](https://github.com/microsoft/vscode-jupyter) | 🟢 Open |
+| 14 | [Weighted quantile returns NaN when data contains infinite...](https://github.com/pydata/xarray/issues/12184) | [pydata/xarray](https://github.com/pydata/xarray) | 🟢 Open |
 <!-- ISSUES:BUGS:END -->
 
 </details>
@@ -117,16 +117,16 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 <!-- ISSUES:HARD:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [Update demo video on adding packages for Using ExecuTorch...](https://github.com/pytorch/executorch/issues/17425) | [pytorch/executorch](https://github.com/pytorch/executorch) | 🟢 Open |
-| 2 | [Document potential traps around Rasterio's multiple envir...](https://github.com/rasterio/rasterio/issues/1270) | [rasterio/rasterio](https://github.com/rasterio/rasterio) | 🟢 Open |
-| 3 | [Add KV Cache for Autoregressive Inference](https://github.com/huggingface/diffusers/issues/12600) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
-| 4 | [[Doc]: incorporate artist architecture content from matpl...](https://github.com/matplotlib/matplotlib/issues/31597) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
-| 5 | [Applied Module Functors should be treated as Modules](https://github.com/rocq-prover/rocq/issues/21238) | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 🟢 Open |
-| 6 | [[Tracker] use micro-conditioning for the SDXL trainers](https://github.com/huggingface/diffusers/issues/6586) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
+| 1 | [Version- and runtime-aware capability flags (`dialect.sup...](https://github.com/sequelize/sequelize/issues/18449) | [sequelize/sequelize](https://github.com/sequelize/sequelize) | 🟢 Open |
+| 2 | [Add friedman's H statistic](https://github.com/scikit-learn/scikit-learn/issues/22383) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
+| 3 | [How to achieve customized polymorphic association in sequ...](https://github.com/sequelize/sequelize/issues/10961) | [sequelize/sequelize](https://github.com/sequelize/sequelize) | 🟢 Open |
+| 4 | [matplotlib eventplot not shows all the binary data for bi...](https://github.com/matplotlib/matplotlib/issues/20243) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
+| 5 | [Add KV Cache for Autoregressive Inference](https://github.com/huggingface/diffusers/issues/12600) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
+| 6 | [AnimateDiff SparseCtrl RGB does not work as expected](https://github.com/huggingface/diffusers/issues/9508) | [huggingface/diffusers](https://github.com/huggingface/diffusers) | 🟢 Open |
 | 7 | [Improve tests by using global_random_seed fixture to make...](https://github.com/scikit-learn/scikit-learn/issues/22827) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
-| 8 | [[MNT]: Data size consistency checks in _CollectionsWithSizes](https://github.com/matplotlib/matplotlib/issues/28833) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
-| 9 | [Add friedman's H statistic](https://github.com/scikit-learn/scikit-learn/issues/22383) | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 🟢 Open |
-| 10 | [Ltac's tactics in terms pick up the wrong variable when n...](https://github.com/rocq-prover/rocq/issues/7210) | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 🟢 Open |
+| 8 | [Proper distributed tests](https://github.com/lightly-ai/lightly/issues/1982) | [lightly-ai/lightly](https://github.com/lightly-ai/lightly) | 🟢 Open |
+| 9 | [Document potential traps around Rasterio's multiple envir...](https://github.com/rasterio/rasterio/issues/1270) | [rasterio/rasterio](https://github.com/rasterio/rasterio) | 🟢 Open |
+| 10 | [[MNT]: Data size consistency checks in _CollectionsWithSizes](https://github.com/matplotlib/matplotlib/issues/28833) | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 🟢 Open |
 <!-- ISSUES:HARD:END -->
 
 </details>

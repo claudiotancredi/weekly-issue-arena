@@ -22,633 +22,6 @@
       "hard": []
     }
   },
-  "2026-W51": {
-    "fetched_at": "2026-12-18T17:00:00+00:00",
-    "issues": {
-      "gfi": [
-        {
-          "number": 1865,
-          "title": "\u3010\u6587\u6863\u5b63\u3011\u3010SECRETFLOW\u3011\u9a8c\u8bc1\u6587\u6863\u300c\u7528\u6237\u6307\u5357-\u9884\u5904\u7406-WOE\u7f16\u7801\u300d",
-          "url": "https://github.com/secretflow/secretflow/issues/1865",
-          "owner": "secretflow",
-          "repo": "secretflow",
-          "repo_url": "https://github.com/secretflow/secretflow",
-          "created_at": "2025-05-23T05:37:10Z",
-          "updated_at": "2026-04-27T07:53:25Z",
-          "author": "Candicepan",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 49222,
-          "title": "Core Bad environment variable format cause segfault on import",
-          "url": "https://github.com/ray-project/ray/issues/49222",
-          "owner": "ray-project",
-          "repo": "ray",
-          "repo_url": "https://github.com/ray-project/ray",
-          "created_at": "2024-12-11T23:12:14Z",
-          "updated_at": "2026-11-25T09:54:12Z",
-          "author": "jmuncaster",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 1863,
-          "title": "ruff usage",
-          "url": "https://github.com/CS-SI/eodag/issues/1863",
-          "owner": "CS-SI",
-          "repo": "eodag",
-          "repo_url": "https://github.com/CS-SI/eodag",
-          "created_at": "2025-10-02T15:20:19Z",
-          "updated_at": "2026-09-01T12:29:36Z",
-          "author": "sbrunato",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 15,
-          "title": "[TODO] Long term: Add More MCP application support and more applications",
-          "url": "https://github.com/StarTrail-org/LEANN/issues/15",
-          "owner": "StarTrail-org",
-          "repo": "LEANN",
-          "repo_url": "https://github.com/StarTrail-org/LEANN",
-          "created_at": "2025-07-30T20:01:23Z",
-          "updated_at": "2026-12-18T21:09:58Z",
-          "author": "yichuan-w",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 3644,
-          "title": "[Voxt] Voxt Feedback",
-          "url": "https://github.com/sgl-project/sglang-omni/issues/3644",
-          "owner": "sgl-project",
-          "repo": "sglang-omni",
-          "repo_url": "https://github.com/sgl-project/sglang-omni",
-          "created_at": "2026-11-07T18:28:01Z",
-          "updated_at": "2026-11-13T08:09:12Z",
-          "author": "XXXXRT666",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 729,
-          "title": "Fix hack in trait.lookup function",
-          "url": "https://github.com/PecanProject/pecan/issues/729",
-          "owner": "PecanProject",
-          "repo": "pecan",
-          "repo_url": "https://github.com/PecanProject/pecan",
-          "created_at": "2016-02-22T20:49:45Z",
-          "updated_at": "2026-12-18T16:46:00Z",
-          "author": "tonygardella",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "R",
-          "has_pr": false
-        },
-        {
-          "number": 2962,
-          "title": "Implement distributed KNN `.predict_proba()` through `mpi4py`",
-          "url": "https://github.com/uxlfoundation/scikit-learn-intelex/issues/2962",
-          "owner": "uxlfoundation",
-          "repo": "scikit-learn-intelex",
-          "repo_url": "https://github.com/uxlfoundation/scikit-learn-intelex",
-          "created_at": "2026-02-24T08:33:34Z",
-          "updated_at": "2026-11-06T09:49:26Z",
-          "author": "david-cortes-intel",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 6416,
-          "title": "Create an enum for possible `gen_ai.operation.name` values",
-          "url": "https://github.com/getsentry/sentry-python/issues/6416",
-          "owner": "getsentry",
-          "repo": "sentry-python",
-          "repo_url": "https://github.com/getsentry/sentry-python",
-          "created_at": "2026-05-26T15:34:53Z",
-          "updated_at": "2026-12-14T12:13:43Z",
-          "author": "alexander-alderman-webb",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 11976,
-          "title": "Lifetime Stree Test Optimizaton",
-          "url": "https://github.com/microsoft/microsoft-ui-xaml/issues/11976",
-          "owner": "microsoft",
-          "repo": "microsoft-ui-xaml",
-          "repo_url": "https://github.com/microsoft/microsoft-ui-xaml",
-          "created_at": "2026-09-23T04:47:48Z",
-          "updated_at": "2026-09-23T06:21:09Z",
-          "author": "protikbiswas100",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "C++",
-          "has_pr": false
-        },
-        {
-          "number": 37753,
-          "title": "[Feature]: Unify MoE \"Oracles\" with Class Structure",
-          "url": "https://github.com/vllm-project/vllm/issues/37753",
-          "owner": "vllm-project",
-          "repo": "vllm",
-          "repo_url": "https://github.com/vllm-project/vllm",
-          "created_at": "2026-03-21T17:29:49Z",
-          "updated_at": "2026-12-18T06:35:52Z",
-          "author": "robertgshaw2-redhat",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 9450,
-          "title": "Rollup queries can never use more than 25% of available memory",
-          "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/issues/9450",
-          "owner": "VictoriaMetrics",
-          "repo": "VictoriaMetrics",
-          "repo_url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
-          "created_at": "2025-07-16T12:12:55Z",
-          "updated_at": "2026-04-03T16:10:16Z",
-          "author": "lllamnyp",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Go",
-          "has_pr": false
-        },
-        {
-          "number": 400,
-          "title": "Add Support for the current Syslog Protocol (RFC 5424)",
-          "url": "https://github.com/nginx/nginx/issues/400",
-          "owner": "nginx",
-          "repo": "nginx",
-          "repo_url": "https://github.com/nginx/nginx",
-          "created_at": "2024-12-20T09:29:25Z",
-          "updated_at": "2026-11-30T17:26:38Z",
-          "author": "thekief",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "C",
-          "has_pr": false
-        },
-        {
-          "number": 79263,
-          "title": "Document using Unity Ontology tools from Airflow agents with DatabricksUnityMCPToolset",
-          "url": "https://github.com/apache/airflow/issues/79263",
-          "owner": "apache",
-          "repo": "airflow",
-          "repo_url": "https://github.com/apache/airflow",
-          "created_at": "2026-12-17T11:28:43Z",
-          "updated_at": "2026-12-18T05:18:58Z",
-          "author": "firasbouzazi",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 64880,
-          "title": "[Data] Unity Catalog Delta Table Reads Won't Work with GCP Databricks",
-          "url": "https://github.com/ray-project/ray/issues/64880",
-          "owner": "ray-project",
-          "repo": "ray",
-          "repo_url": "https://github.com/ray-project/ray",
-          "created_at": "2026-07-20T17:07:21Z",
-          "updated_at": "2026-11-28T23:02:05Z",
-          "author": "kyuds",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 665,
-          "title": "Aggregator tracker",
-          "url": "https://github.com/SimplexLab/TorchJD/issues/665",
-          "owner": "SimplexLab",
-          "repo": "TorchJD",
-          "repo_url": "https://github.com/SimplexLab/TorchJD",
-          "created_at": "2026-05-05T17:43:39Z",
-          "updated_at": "2026-10-03T09:19:37Z",
-          "author": "ValerianRey",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 1356,
-          "title": "`error_page` for HTTP 413 doesn't work with HTTP/2 or HTTP/3",
-          "url": "https://github.com/nginx/nginx/issues/1356",
-          "owner": "nginx",
-          "repo": "nginx",
-          "repo_url": "https://github.com/nginx/nginx",
-          "created_at": "2026-05-14T00:59:26Z",
-          "updated_at": "2026-11-27T19:31:49Z",
-          "author": "ButteredCats",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "C",
-          "has_pr": false
-        },
-        {
-          "number": 311,
-          "title": "Replace instances of pa.PandasDtype enum with python, numpy, pandas types",
-          "url": "https://github.com/unionai-oss/pandera/issues/311",
-          "owner": "unionai-oss",
-          "repo": "pandera",
-          "repo_url": "https://github.com/unionai-oss/pandera",
-          "created_at": "2020-10-28T01:03:47Z",
-          "updated_at": "2026-05-21T22:52:36Z",
-          "author": "cosmicbboy",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 163,
-          "title": "Docs: MCP setup for more clients, and an MCP registry entry",
-          "url": "https://github.com/walidboulanouar/freefall/issues/163",
-          "owner": "walidboulanouar",
-          "repo": "freefall",
-          "repo_url": "https://github.com/walidboulanouar/freefall",
-          "created_at": "2026-12-15T13:38:28Z",
-          "updated_at": "2026-12-18T19:54:22Z",
-          "author": "walidboulanouar",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 6121,
-          "title": "Allow HTML for helper text in fields",
-          "url": "https://github.com/MudBlazor/MudBlazor/issues/6121",
-          "owner": "MudBlazor",
-          "repo": "MudBlazor",
-          "repo_url": "https://github.com/MudBlazor/MudBlazor",
-          "created_at": "2023-01-09T16:53:20Z",
-          "updated_at": "2026-12-10T10:56:06Z",
-          "author": "benm-eras",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "C#",
-          "has_pr": false
-        },
-        {
-          "number": 433,
-          "title": "filtering directories,  hiding some panel",
-          "url": "https://github.com/yorukot/superfile/issues/433",
-          "owner": "yorukot",
-          "repo": "superfile",
-          "repo_url": "https://github.com/yorukot/superfile",
-          "created_at": "2024-10-28T14:42:09Z",
-          "updated_at": "2026-06-19T02:39:18Z",
-          "author": "ayii0111",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Go",
-          "has_pr": false
-        }
-      ],
-      "bug": [
-        {
-          "number": 886,
-          "title": "The post-connect check can withdraw a working connection when its probe action needs a missing scope",
-          "url": "https://github.com/CopilotKit/OpenBot/issues/886",
-          "owner": "CopilotKit",
-          "repo": "OpenBot",
-          "repo_url": "https://github.com/CopilotKit/OpenBot",
-          "created_at": "2026-10-29T15:41:07Z",
-          "updated_at": "2026-10-29T15:41:50Z",
-          "author": "mxmzb",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "TypeScript",
-          "has_pr": false
-        },
-        {
-          "number": 935,
-          "title": "Python: `--callers` misses calls through a package that re-exports the function (`import pkg; pkg.f()`)",
-          "url": "https://github.com/redhat-et/ripwire/issues/935",
-          "owner": "redhat-et",
-          "repo": "ripwire",
-          "repo_url": "https://github.com/redhat-et/ripwire",
-          "created_at": "2026-12-01T14:17:10Z",
-          "updated_at": "2026-12-09T15:36:10Z",
-          "author": "joyful-ii-V-I",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "C++",
-          "has_pr": false
-        },
-        {
-          "number": 23931,
-          "title": "Wheel variants: mkl dependency is not installed when the mkl variant of numpy/scipy is selected",
-          "url": "https://github.com/astral-sh/uv/issues/23931",
-          "owner": "astral-sh",
-          "repo": "uv",
-          "repo_url": "https://github.com/astral-sh/uv",
-          "created_at": "2026-12-16T17:03:29Z",
-          "updated_at": "2026-12-18T11:38:17Z",
-          "author": "kumaraditya303",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Rust",
-          "has_pr": false
-        },
-        {
-          "number": 12885,
-          "title": "Critical memory leak on free-threaded Python",
-          "url": "https://github.com/dask/dask/issues/12885",
-          "owner": "dask",
-          "repo": "dask",
-          "repo_url": "https://github.com/dask/dask",
-          "created_at": "2026-12-16T14:39:03Z",
-          "updated_at": "2026-12-16T14:39:03Z",
-          "author": "crusaderky",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 937,
-          "title": "Go: grouped parameters `a, b int` are counted as one parameter (`params=`, qd params kind, `--edit-check` arity)",
-          "url": "https://github.com/redhat-et/ripwire/issues/937",
-          "owner": "redhat-et",
-          "repo": "ripwire",
-          "repo_url": "https://github.com/redhat-et/ripwire",
-          "created_at": "2026-12-01T14:17:16Z",
-          "updated_at": "2026-12-09T04:11:37Z",
-          "author": "joyful-ii-V-I",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "C++",
-          "has_pr": false
-        },
-        {
-          "number": 2055,
-          "title": "[Bug]: Wallpaper on AOD: Wallpaper turns black while and after playing media",
-          "url": "https://github.com/sameerasw/essentials/issues/2055",
-          "owner": "sameerasw",
-          "repo": "essentials",
-          "repo_url": "https://github.com/sameerasw/essentials",
-          "created_at": "2026-12-09T11:06:47Z",
-          "updated_at": "2026-12-17T22:40:10Z",
-          "author": "coceoyoutub",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Kotlin",
-          "has_pr": false
-        },
-        {
-          "number": 29849,
-          "title": "[Bug]: `fn returns aliasing array` pragma doesn't enforce `ref` intent",
-          "url": "https://github.com/chapel-lang/chapel/issues/29849",
-          "owner": "chapel-lang",
-          "repo": "chapel",
-          "repo_url": "https://github.com/chapel-lang/chapel",
-          "created_at": "2026-12-17T18:40:01Z",
-          "updated_at": "2026-12-17T18:40:24Z",
-          "author": "jabraham17",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Chapel",
-          "has_pr": false
-        },
-        {
-          "number": 13859,
-          "title": "GitHub ruleset patterns are matched differently than on GitHub",
-          "url": "https://github.com/prowler-cloud/prowler/issues/13859",
-          "owner": "prowler-cloud",
-          "repo": "prowler",
-          "repo_url": "https://github.com/prowler-cloud/prowler",
-          "created_at": "2026-12-18T08:07:40Z",
-          "updated_at": "2026-12-18T08:16:37Z",
-          "author": "gorkemhayan",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": true
-        },
-        {
-          "number": 519,
-          "title": "[Bug] Desktop installer fails / breaks when changing installation directory to a custom path (e.g., D: drive)",
-          "url": "https://github.com/FlashML-org/FreeToken/issues/519",
-          "owner": "FlashML-org",
-          "repo": "FreeToken",
-          "repo_url": "https://github.com/FlashML-org/FreeToken",
-          "created_at": "2026-09-18T07:09:11Z",
-          "updated_at": "2026-11-29T21:38:32Z",
-          "author": "Novicracker",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 1706,
-          "title": "Actors from CesiumSubLevel appear at world origin (screen center) after switching levels with OpenLevel",
-          "url": "https://github.com/CesiumGS/cesium-unreal/issues/1706",
-          "owner": "CesiumGS",
-          "repo": "cesium-unreal",
-          "repo_url": "https://github.com/CesiumGS/cesium-unreal",
-          "created_at": "2025-07-07T07:46:05Z",
-          "updated_at": "2026-10-22T20:37:45Z",
-          "author": "Janexr",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "C++",
-          "has_pr": false
-        },
-        {
-          "number": 29817,
-          "title": "[Bug]: DynamicLoading checks don't work with clang+gasnet",
-          "url": "https://github.com/chapel-lang/chapel/issues/29817",
-          "owner": "chapel-lang",
-          "repo": "chapel",
-          "repo_url": "https://github.com/chapel-lang/chapel",
-          "created_at": "2026-12-10T17:49:22Z",
-          "updated_at": "2026-12-15T23:18:01Z",
-          "author": "jabraham17",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Chapel",
-          "has_pr": false
-        },
-        {
-          "number": 7148,
-          "title": "Published content not listed in their collection UI",
-          "url": "https://github.com/decaporg/decap-cms/issues/7148",
-          "owner": "decaporg",
-          "repo": "decap-cms",
-          "repo_url": "https://github.com/decaporg/decap-cms",
-          "created_at": "2024-03-16T19:47:16Z",
-          "updated_at": "2026-10-20T18:44:10Z",
-          "author": "nhoizey",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "JavaScript",
-          "has_pr": false
-        },
-        {
-          "number": 3179,
-          "title": "Rotated rasters and bounds",
-          "url": "https://github.com/rasterio/rasterio/issues/3179",
-          "owner": "rasterio",
-          "repo": "rasterio",
-          "repo_url": "https://github.com/rasterio/rasterio",
-          "created_at": "2024-09-18T06:49:19Z",
-          "updated_at": "2026-07-08T03:46:21Z",
-          "author": "groutr",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 2505,
-          "title": "Security vulnerability disclosure request \u2014 CVE-2026-35774",
-          "url": "https://github.com/h2oai/wave/issues/2505",
-          "owner": "h2oai",
-          "repo": "wave",
-          "repo_url": "https://github.com/h2oai/wave",
-          "created_at": "2026-09-20T17:07:37Z",
-          "updated_at": "2026-09-20T17:07:37Z",
-          "author": "leamya123",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        }
-      ],
-      "hard": [
-        {
-          "number": 17425,
-          "title": "Update demo video on adding packages for Using ExecuTorch on iOS",
-          "url": "https://github.com/pytorch/executorch/issues/17425",
-          "owner": "pytorch",
-          "repo": "executorch",
-          "repo_url": "https://github.com/pytorch/executorch",
-          "created_at": "2026-02-12T20:06:27Z",
-          "updated_at": "2026-05-14T21:57:32Z",
-          "author": "nil-is-all",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 1270,
-          "title": "Document potential traps around Rasterio's multiple environments vs. GDAL's single environment",
-          "url": "https://github.com/rasterio/rasterio/issues/1270",
-          "owner": "rasterio",
-          "repo": "rasterio",
-          "repo_url": "https://github.com/rasterio/rasterio",
-          "created_at": "2018-02-06T06:34:05Z",
-          "updated_at": "2025-12-20T05:29:44Z",
-          "author": "geowurster",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 12600,
-          "title": "Add KV Cache for Autoregressive Inference",
-          "url": "https://github.com/huggingface/diffusers/issues/12600",
-          "owner": "huggingface",
-          "repo": "diffusers",
-          "repo_url": "https://github.com/huggingface/diffusers",
-          "created_at": "2025-11-06T08:03:55Z",
-          "updated_at": "2026-05-06T20:36:05Z",
-          "author": "DN6",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 31597,
-          "title": "[Doc]: incorporate artist architecture content from matplotlib papers",
-          "url": "https://github.com/matplotlib/matplotlib/issues/31597",
-          "owner": "matplotlib",
-          "repo": "matplotlib",
-          "repo_url": "https://github.com/matplotlib/matplotlib",
-          "created_at": "2026-05-01T15:05:32Z",
-          "updated_at": "2026-05-27T13:26:43Z",
-          "author": "story645",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 21238,
-          "title": "Applied Module Functors should be treated as Modules",
-          "url": "https://github.com/rocq-prover/rocq/issues/21238",
-          "owner": "rocq-prover",
-          "repo": "rocq",
-          "repo_url": "https://github.com/rocq-prover/rocq",
-          "created_at": "2025-10-28T08:15:23Z",
-          "updated_at": "2025-10-28T17:56:37Z",
-          "author": "orhid",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "OCaml",
-          "has_pr": false
-        },
-        {
-          "number": 6586,
-          "title": "[Tracker] use micro-conditioning for the SDXL trainers",
-          "url": "https://github.com/huggingface/diffusers/issues/6586",
-          "owner": "huggingface",
-          "repo": "diffusers",
-          "repo_url": "https://github.com/huggingface/diffusers",
-          "created_at": "2024-01-16T02:15:22Z",
-          "updated_at": "2026-09-02T12:48:32Z",
-          "author": "sayakpaul",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 22827,
-          "title": "Improve tests by using global_random_seed fixture to make them less seed-sensitive",
-          "url": "https://github.com/scikit-learn/scikit-learn/issues/22827",
-          "owner": "scikit-learn",
-          "repo": "scikit-learn",
-          "repo_url": "https://github.com/scikit-learn/scikit-learn",
-          "created_at": "2022-03-14T10:15:11Z",
-          "updated_at": "2026-11-25T03:08:57Z",
-          "author": "ogrisel",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 28833,
-          "title": "[MNT]: Data size consistency checks in _CollectionsWithSizes",
-          "url": "https://github.com/matplotlib/matplotlib/issues/28833",
-          "owner": "matplotlib",
-          "repo": "matplotlib",
-          "repo_url": "https://github.com/matplotlib/matplotlib",
-          "created_at": "2024-09-18T09:04:25Z",
-          "updated_at": "2026-11-20T10:31:08Z",
-          "author": "timhoffm",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 22383,
-          "title": "Add friedman's H statistic",
-          "url": "https://github.com/scikit-learn/scikit-learn/issues/22383",
-          "owner": "scikit-learn",
-          "repo": "scikit-learn",
-          "repo_url": "https://github.com/scikit-learn/scikit-learn",
-          "created_at": "2022-02-04T22:21:48Z",
-          "updated_at": "2026-10-24T21:24:34Z",
-          "author": "amueller",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "Python",
-          "has_pr": false
-        },
-        {
-          "number": 7210,
-          "title": "Ltac's tactics in terms pick up the wrong variable when names are repeated",
-          "url": "https://github.com/rocq-prover/rocq/issues/7210",
-          "owner": "rocq-prover",
-          "repo": "rocq",
-          "repo_url": "https://github.com/rocq-prover/rocq",
-          "created_at": "2018-04-09T23:06:23Z",
-          "updated_at": "2026-12-09T16:43:58Z",
-          "author": "JasonGross",
-          "listed_at": "2026-12-18T17:00:00+00:00",
-          "language": "OCaml",
-          "has_pr": false
-        }
-      ]
-    }
-  },
   "2026-W52": {
     "fetched_at": "2026-12-25T17:00:00+00:00",
     "issues": {
@@ -664,7 +37,8 @@
           "updated_at": "2026-12-22T13:01:21Z",
           "author": "zhuohan123",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 1629,
@@ -677,7 +51,8 @@
           "updated_at": "2026-11-11T11:21:10Z",
           "author": "drammock",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 21379,
@@ -690,7 +65,8 @@
           "updated_at": "2026-12-25T09:52:28Z",
           "author": "dinowernli",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 74268,
@@ -703,7 +79,8 @@
           "updated_at": "2026-12-21T14:11:45Z",
           "author": "75aa1165-012c-43ea-85f3-06f5b73850b3",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 26,
@@ -716,7 +93,8 @@
           "updated_at": "2026-04-13T04:55:21Z",
           "author": "ipfgao",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 68382,
@@ -729,7 +107,8 @@
           "updated_at": "2026-12-25T09:52:14Z",
           "author": "amoghrajesh",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 30923,
@@ -742,7 +121,8 @@
           "updated_at": "2026-12-10T19:11:09Z",
           "author": "asfimport",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "C++"
+          "language": "C++",
+          "has_pr": false
         },
         {
           "number": 25002,
@@ -755,7 +135,8 @@
           "updated_at": "2026-12-21T12:34:49Z",
           "author": "AgentCoffeeBreak",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 975,
@@ -768,7 +149,8 @@
           "updated_at": "2026-08-22T15:42:57Z",
           "author": "Lancetnik",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 43724,
@@ -781,7 +163,8 @@
           "updated_at": "2026-12-21T04:26:07Z",
           "author": "belkadan",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Swift"
+          "language": "Swift",
+          "has_pr": false
         },
         {
           "number": 1829,
@@ -794,7 +177,8 @@
           "updated_at": "2026-11-09T02:24:27Z",
           "author": "gokceneraslan",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 308,
@@ -807,7 +191,8 @@
           "updated_at": "2026-12-25T15:51:04Z",
           "author": "qdrddr",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 5632,
@@ -820,7 +205,8 @@
           "updated_at": "2026-11-26T21:41:14Z",
           "author": "tejiriderek87",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 9300,
@@ -833,7 +219,8 @@
           "updated_at": "2026-12-23T12:11:25Z",
           "author": "AmethystLiang",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 16214,
@@ -846,7 +233,8 @@
           "updated_at": "2026-12-15T17:31:50Z",
           "author": "matrixbot",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 438,
@@ -859,7 +247,8 @@
           "updated_at": "2026-08-21T08:08:36Z",
           "author": "weihubeats",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Java"
+          "language": "Java",
+          "has_pr": false
         },
         {
           "number": 3957,
@@ -872,7 +261,8 @@
           "updated_at": "2026-12-01T04:51:24Z",
           "author": "philpax",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "C++"
+          "language": "C++",
+          "has_pr": false
         },
         {
           "number": 6084,
@@ -885,7 +275,8 @@
           "updated_at": "2026-12-22T11:44:27Z",
           "author": "nios-x",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 4648,
@@ -898,7 +289,8 @@
           "updated_at": "2026-10-04T14:34:09Z",
           "author": "lingxiao-wu",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Java"
+          "language": "Java",
+          "has_pr": false
         },
         {
           "number": 684,
@@ -911,7 +303,8 @@
           "updated_at": "2026-12-25T20:41:44Z",
           "author": "msoedov",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         }
       ],
       "bug": [
@@ -926,7 +319,8 @@
           "updated_at": "2026-12-25T17:39:39Z",
           "author": "lstein",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 3608,
@@ -939,7 +333,8 @@
           "updated_at": "2026-12-21T18:00:15Z",
           "author": "djhoese",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 14293,
@@ -952,7 +347,8 @@
           "updated_at": "2026-12-25T14:14:55Z",
           "author": "DaZuiZui",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Java"
+          "language": "Java",
+          "has_pr": false
         },
         {
           "number": 1782,
@@ -965,7 +361,8 @@
           "updated_at": "2026-12-23T02:16:56Z",
           "author": "EndlessEnding",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "C++"
+          "language": "C++",
+          "has_pr": false
         },
         {
           "number": 5580,
@@ -978,7 +375,8 @@
           "updated_at": "2026-12-23T20:18:36Z",
           "author": "wx2020",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "JavaScript"
+          "language": "JavaScript",
+          "has_pr": false
         },
         {
           "number": 4883,
@@ -991,7 +389,8 @@
           "updated_at": "2026-11-16T05:33:27Z",
           "author": "apsdehal",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 4147,
@@ -1004,7 +403,8 @@
           "updated_at": "2026-11-18T12:20:17Z",
           "author": "mcintyre321",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "JavaScript"
+          "language": "JavaScript",
+          "has_pr": false
         },
         {
           "number": 8608,
@@ -1017,7 +417,8 @@
           "updated_at": "2026-12-23T22:49:39Z",
           "author": "JacobDackman",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 20609,
@@ -1030,7 +431,8 @@
           "updated_at": "2026-12-23T14:43:47Z",
           "author": "11eggflower",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Erlang"
+          "language": "Erlang",
+          "has_pr": false
         },
         {
           "number": 22530,
@@ -1043,7 +445,8 @@
           "updated_at": "2026-12-25T17:12:32Z",
           "author": "rogalski",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 349830,
@@ -1056,7 +459,8 @@
           "updated_at": "2026-12-25T14:51:52Z",
           "author": "bull-alexander-nehmer",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 703,
@@ -1069,7 +473,8 @@
           "updated_at": "2026-07-17T12:45:32Z",
           "author": "feross",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "JavaScript"
+          "language": "JavaScript",
+          "has_pr": false
         },
         {
           "number": 17629,
@@ -1082,7 +487,8 @@
           "updated_at": "2026-12-24T22:54:29Z",
           "author": "huynhducloi00",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 12184,
@@ -1095,7 +501,8 @@
           "updated_at": "2026-12-25T21:46:09Z",
           "author": "kramasrisurya",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         }
       ],
       "hard": [
@@ -1110,7 +517,8 @@
           "updated_at": "2026-09-24T06:08:42Z",
           "author": "wikirik-agent",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 22383,
@@ -1123,7 +531,8 @@
           "updated_at": "2026-10-24T21:24:34Z",
           "author": "amueller",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 10961,
@@ -1136,7 +545,8 @@
           "updated_at": "2026-09-02T05:39:04Z",
           "author": "haseebsaeed",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "TypeScript"
+          "language": "TypeScript",
+          "has_pr": false
         },
         {
           "number": 20243,
@@ -1149,7 +559,8 @@
           "updated_at": "2026-12-02T18:22:12Z",
           "author": "lorenzgutierrez",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 12600,
@@ -1162,7 +573,8 @@
           "updated_at": "2026-05-06T20:36:05Z",
           "author": "DN6",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 9508,
@@ -1175,7 +587,8 @@
           "updated_at": "2025-08-10T16:47:50Z",
           "author": "a-r-r-o-w",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 22827,
@@ -1188,7 +601,8 @@
           "updated_at": "2026-11-25T03:08:57Z",
           "author": "ogrisel",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 1982,
@@ -1201,7 +615,8 @@
           "updated_at": "2026-10-21T11:52:47Z",
           "author": "liopeer",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 1270,
@@ -1214,7 +629,8 @@
           "updated_at": "2025-12-20T05:29:44Z",
           "author": "geowurster",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         },
         {
           "number": 28833,
@@ -1227,7 +643,8 @@
           "updated_at": "2026-11-20T10:31:08Z",
           "author": "timhoffm",
           "listed_at": "2026-12-25T17:00:00+00:00",
-          "language": "Python"
+          "language": "Python",
+          "has_pr": false
         }
       ]
     }

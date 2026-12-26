@@ -93,7 +93,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 <!-- ISSUES:BUGS:START -->
 | # | Title | Repository | Status |
 |---|-------|------------|--------|
-| 1 | [[bug]: Atlas Cloud can submit and bill an image job again...](https://github.com/invoke-ai/InvokeAI/issues/10696) | [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 🟢 Open |
+| 1 | [[bug]: Atlas Cloud can submit and bill an image job again...](https://github.com/invoke-ai/InvokeAI/issues/10696) | [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 🟡 PR Proposed |
 | 2 | [LuminanceSharpeningCompositor (`vis_sharpened_ir`) produc...](https://github.com/pytroll/satpy/issues/3608) | [pytroll/satpy](https://github.com/pytroll/satpy) | 🟢 Open |
 | 3 | [[Bug][Connector-V2][FakeSource] Out-of-range TINYINT and ...](https://github.com/apache/seatunnel/issues/14293) | [apache/seatunnel](https://github.com/apache/seatunnel) | 🟢 Open |
 | 4 | [[Bug] 全拼混入简拼时 Trigram、神经网络、octagram 语法模型均不参与整句组句，仅剩 Unigr...](https://github.com/metasequoiaime/msime-windows/issues/1782) | [metasequoiaime/msime-windows](https://github.com/metasequoiaime/msime-windows) | 🟢 Open |

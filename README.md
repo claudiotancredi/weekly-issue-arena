@@ -106,7 +106,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 11 | [Open in VS Code from Agents creates a second WSL dev cont...](https://github.com/microsoft/vscode/issues/349830) | [microsoft/vscode](https://github.com/microsoft/vscode) | 🟢 Open |
 | 12 | [`maxConns` option is ignored for incoming connections](https://github.com/webtorrent/webtorrent/issues/703) | [webtorrent/webtorrent](https://github.com/webtorrent/webtorrent) | 🟢 Open |
 | 13 | [Error: [UriError]: Scheme is missing: {scheme: "", author...](https://github.com/microsoft/vscode-jupyter/issues/17629) | [microsoft/vscode-jupyter](https://github.com/microsoft/vscode-jupyter) | 🟢 Open |
-| 14 | [Weighted quantile returns NaN when data contains infinite...](https://github.com/pydata/xarray/issues/12184) | [pydata/xarray](https://github.com/pydata/xarray) | 🟢 Open |
+| 14 | [Weighted quantile returns NaN when data contains infinite...](https://github.com/pydata/xarray/issues/12184) | [pydata/xarray](https://github.com/pydata/xarray) | 🟡 PR Proposed |
 <!-- ISSUES:BUGS:END -->
 
 </details>

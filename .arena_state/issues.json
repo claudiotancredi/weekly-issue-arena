@@ -348,7 +348,8 @@
           "author": "DaZuiZui",
           "listed_at": "2026-12-25T17:00:00+00:00",
           "language": "Java",
-          "has_pr": true
+          "has_pr": true,
+          "closed": true
         },
         {
           "number": 1782,

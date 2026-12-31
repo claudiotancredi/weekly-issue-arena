@@ -71,7 +71,7 @@ Opt in once, with one form. Nothing about you is tracked until you do.
 | 6 | [Connection port field does not validate that the value is...](https://github.com/apache/airflow/issues/68382) | [apache/airflow](https://github.com/apache/airflow) | 🟢 Open |
 | 7 | [NotImplemented: serializing ExampleFunctionOptionsType to...](https://github.com/apache/arrow/issues/30923) | [apache/arrow](https://github.com/apache/arrow) | 🟢 Open |
 | 8 | [Docs proposal: 'Waiting on the outside world' checklist s...](https://github.com/run-llama/llama_index/issues/25002) | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 🟢 Open |
-| 9 | [Feature: use aio_pika.Pool to connect RMQ](https://github.com/ag2ai/faststream/issues/975) | [ag2ai/faststream](https://github.com/ag2ai/faststream) | 🟢 Open |
+| 9 | [Feature: use aio_pika.Pool to connect RMQ](https://github.com/ag2ai/faststream/issues/975) | [ag2ai/faststream](https://github.com/ag2ai/faststream) | 🟡 PR Proposed |
 | 10 | [[SR-1111] Non-optimized builds should avoid redundant thi...](https://github.com/swiftlang/swift/issues/43724) | [swiftlang/swift](https://github.com/swiftlang/swift) | 🟢 Open |
 | 11 | [Minimum cell cutoff in sc.pl.dotplot](https://github.com/scverse/scanpy/issues/1829) | [scverse/scanpy](https://github.com/scverse/scanpy) | 🟢 Open |
 | 12 | [[Feature] Anthropic-compatible API](https://github.com/algorithmicsuperintelligence/optillm/issues/308) | [algorithmicsuperintelligence/optillm](https://github.com/algorithmicsuperintelligence/optillm) | 🟢 Open |

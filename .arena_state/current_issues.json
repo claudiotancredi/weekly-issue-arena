@@ -4,6 +4,7 @@
     "repo": "CQL",
     "number": 89,
     "category": "gfi",
+    "has_pr": false,
     "language": "Java"
   },
   {
@@ -11,6 +12,7 @@
     "repo": "llama_index",
     "number": 24723,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -18,6 +20,7 @@
     "repo": "slither",
     "number": 2141,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -25,6 +28,7 @@
     "repo": "mteb",
     "number": 95,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -32,6 +36,7 @@
     "repo": "opentelemetry-collector-contrib",
     "number": 51845,
     "category": "gfi",
+    "has_pr": false,
     "language": "Go"
   },
   {
@@ -39,6 +44,7 @@
     "repo": "llama.cpp",
     "number": 3957,
     "category": "gfi",
+    "has_pr": false,
     "language": null
   },
   {
@@ -46,6 +52,7 @@
     "repo": "pytorch",
     "number": 188317,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -53,6 +60,7 @@
     "repo": "data-juicer",
     "number": 792,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -60,6 +68,7 @@
     "repo": "neural-lam",
     "number": 602,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -67,6 +76,7 @@
     "repo": "xgboost",
     "number": 6496,
     "category": "gfi",
+    "has_pr": false,
     "language": "C++"
   },
   {
@@ -74,6 +84,7 @@
     "repo": "qiskit",
     "number": 17199,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -81,6 +92,7 @@
     "repo": "arrow",
     "number": 30923,
     "category": "gfi",
+    "has_pr": false,
     "language": "C++"
   },
   {
@@ -88,6 +100,7 @@
     "repo": "xdsl",
     "number": 2453,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -95,6 +108,7 @@
     "repo": "data-juicer",
     "number": 667,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -102,6 +116,7 @@
     "repo": "ilastik",
     "number": 2581,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -109,6 +124,7 @@
     "repo": "saleor",
     "number": 13951,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -116,6 +132,7 @@
     "repo": "scipy",
     "number": 3432,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -123,6 +140,7 @@
     "repo": "spark",
     "number": 19,
     "category": "gfi",
+    "has_pr": false,
     "language": "C#"
   },
   {
@@ -130,6 +148,7 @@
     "repo": "chunkhound",
     "number": 587,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -137,6 +156,7 @@
     "repo": "scipy",
     "number": 4368,
     "category": "gfi",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -144,6 +164,7 @@
     "repo": "pangolin",
     "number": 4030,
     "category": "bug",
+    "has_pr": false,
     "language": "TypeScript"
   },
   {
@@ -151,6 +172,7 @@
     "repo": "chatwoot",
     "number": 17269,
     "category": "bug",
+    "has_pr": false,
     "language": "Ruby"
   },
   {
@@ -158,6 +180,7 @@
     "repo": "tesseract",
     "number": 3369,
     "category": "bug",
+    "has_pr": false,
     "language": "C++"
   },
   {
@@ -165,6 +188,7 @@
     "repo": "diffusers",
     "number": 15636,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -172,6 +196,7 @@
     "repo": "openui",
     "number": 2125,
     "category": "bug",
+    "has_pr": false,
     "language": "TypeScript"
   },
   {
@@ -179,6 +204,7 @@
     "repo": "mlflow",
     "number": 9702,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -186,6 +212,7 @@
     "repo": "scikit-learn",
     "number": 15717,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -193,6 +220,7 @@
     "repo": "llama.cpp",
     "number": 9949,
     "category": "bug",
+    "has_pr": false,
     "language": null
   },
   {
@@ -200,6 +228,7 @@
     "repo": "lila",
     "number": 16520,
     "category": "bug",
+    "has_pr": false,
     "language": "Scala"
   },
   {
@@ -207,6 +236,7 @@
     "repo": "kvcached",
     "number": 203,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -214,6 +244,7 @@
     "repo": "lima",
     "number": 6100,
     "category": "bug",
+    "has_pr": false,
     "language": "Go"
   },
   {
@@ -221,6 +252,7 @@
     "repo": "FreeToken",
     "number": 976,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -228,6 +260,7 @@
     "repo": "scikit-learn",
     "number": 35929,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -235,6 +268,7 @@
     "repo": "saleor",
     "number": 16041,
     "category": "bug",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -242,6 +276,7 @@
     "repo": "diffusers",
     "number": 6586,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -249,6 +284,7 @@
     "repo": "diffusers",
     "number": 9508,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -256,6 +292,7 @@
     "repo": "scikit-learn",
     "number": 33965,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -263,6 +300,7 @@
     "repo": "DockSec",
     "number": 287,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -270,6 +308,7 @@
     "repo": "matplotlib",
     "number": 31597,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -277,6 +316,7 @@
     "repo": "matplotlib",
     "number": 20243,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -284,6 +324,7 @@
     "repo": "rasterio",
     "number": 1270,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -291,6 +332,7 @@
     "repo": "DockSec",
     "number": 288,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   },
   {
@@ -298,6 +340,7 @@
     "repo": "scikit-learn",
     "number": 22827,
     "category": "hard",
+    "has_pr": false,
     "language": "Python"
   }
 ]
